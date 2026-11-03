@@ -2,35 +2,34 @@ using UnityEngine;
 using UnityEngine.UI;
 public class SnackAudio : MonoBehaviour, SnackSound
 {
-    enum CaptionType { None, Unwrap, Chewing }
-    [SerializeField] AudioSource effects;
-    [SerializeField] AudioSource chewing;
-    [SerializeField] AudioClip unwrapClip;
+    enum CaptionType { None, Open, Chewing }
+    [SerializeField] float openTime = 1.95f;
     [SerializeField] GameObject caption;
     [SerializeField] Text captionText;
-    [SerializeField] string unwrapCaption = "Opening the bag...";
-    [SerializeField] string chewCaption = "Chewing...";
-    [SerializeField] CaptionType shownCaption = CaptionType.None;
-    public void PlayUnwrap()
+    [SerializeField] string openText = "Opening the bag...";
+    [SerializeField] string chewText = "Chewing...";
+    [SerializeField] CaptionType shownType = CaptionType.None;
+    bool chewing;
+    void Awake() => ShowCaption(CaptionType.None);
+    public void PlayOpen()
     {
-        effects.PlayOneShot(unwrapClip);
-        ShowCaption(CaptionType.Unwrap);
-        CancelInvoke(nameof(AfterUnwrap));
-        Invoke(nameof(AfterUnwrap), unwrapClip.length);
+        ShowCaption(CaptionType.Open);
+        CancelInvoke(nameof(AfterOpen));
+        Invoke(nameof(AfterOpen), openTime);
     }
     public void StartChewing()
     {
-        if (!chewing.isPlaying) chewing.Play();
+        chewing = true;
         ShowCaption(CaptionType.Chewing);
     }
     public void StopChewing()
     {
-        chewing.Stop();
-        if (shownCaption == CaptionType.Chewing) ShowCaption(CaptionType.None);
+        chewing = false;
+        if (shownType == CaptionType.Chewing) ShowCaption(CaptionType.None);
     }
-    void AfterUnwrap()
+    void AfterOpen()
     {
-        if (chewing.isPlaying)
+        if (chewing)
             ShowCaption(CaptionType.Chewing);
         else
             ShowCaption(CaptionType.None);
@@ -45,17 +44,17 @@ public class SnackAudio : MonoBehaviour, SnackSound
 #if UNITY_EDITOR
     void ApplyAfterValidate()
     {
-        if (this != null) ShowCaption(shownCaption);
+        if (this != null) ShowCaption(shownType);
     }
 #endif
     void ShowCaption(CaptionType type)
     {
-        shownCaption = type;
+        shownType = type;
         if (caption == null || captionText == null) return;
-        if (type == CaptionType.Unwrap)
-            captionText.text = unwrapCaption;
+        if (type == CaptionType.Open)
+            captionText.text = openText;
         else if (type == CaptionType.Chewing)
-            captionText.text = chewCaption;
+            captionText.text = chewText;
         else
             captionText.text = "";
         caption.SetActive(type != CaptionType.None);

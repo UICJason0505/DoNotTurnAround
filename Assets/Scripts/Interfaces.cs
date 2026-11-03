@@ -16,7 +16,33 @@ public interface Food
 }
 public interface SnackSound
 {
-    void PlayUnwrap();
+    void PlayOpen();
     void StartChewing();
     void StopChewing();
+}
+public enum TeacherState { Writing, FakeTell, Tell, Grace, Facing }
+public interface Teacher
+{
+    TeacherState CurrentState { get; }
+    bool IsWatching { get; }
+    void SetState(TeacherState state);
+}
+public enum NoiseState { Quiet, Window, Warning }
+public interface Noise
+{
+    NoiseState CurrentNoise { get; }
+    bool IsMasked { get; }
+    void SetNoise(NoiseState state);
+}
+public interface Charge
+{
+    void ShowCharge(float amount, string label, UnityEngine.Color color);
+    void HideCharge();
+}
+public interface Mouth
+{
+    bool IsCharging { get; }
+    bool HasFood { get; }
+    bool IsEating { get; }
+    float ChewPercent { get; }
 }
