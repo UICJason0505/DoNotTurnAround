@@ -18,11 +18,16 @@ public class PlayerEating : MonoBehaviour, Mouth
     [SerializeField] GameObject chips;
     [SerializeField] GameObject progressBar;
     [SerializeField] GameObject chargeBar;
+    [SerializeField] GameObject lesson;
     [SerializeField] float totalUnits = 150f;
     [SerializeField] float fullCharge = 2f;
     [SerializeField] float earlySwallowCooldown = 5f;
     [SerializeField] float mostlyChewedPercent = 70f;
     [SerializeField] float mostlyChewedCooldown = 2.5f;
+    [SerializeField] string earlySwallowReason = "You swallowed too early and coughed!";
+    [SerializeField] string overstuffLabel = "TOO MUCH!";
+    [SerializeField] Color overstuffColor = new Color(0.86f, 0.2f, 0.2f);
+    [SerializeField] string overstuffReason = "You stuffed too much and dropped it!";
     [SerializeField] Color tooShortColor = new Color(0.6f, 0.6f, 0.6f);
     [SerializeField] BiteSize[] biteSizes =
     {
@@ -34,6 +39,7 @@ public class PlayerEating : MonoBehaviour, Mouth
     SnackSound sound;
     Progress progress;
     Charge meter;
+    Lesson judge;
     float chargeStart;
     float bagUnits;
     float eatenUnits;
@@ -52,6 +58,7 @@ public class PlayerEating : MonoBehaviour, Mouth
         sound = chips.GetComponent<SnackSound>();
         progress = progressBar.GetComponent<Progress>();
         meter = chargeBar.GetComponent<Charge>();
+        judge = lesson.GetComponent<Lesson>();
         bagUnits = totalUnits;
         eatenUnits = 0f;
         food.SetRemaining(100f);
@@ -74,10 +81,10 @@ public class PlayerEating : MonoBehaviour, Mouth
     }
     void OnRelease(InputAction.CallbackContext context)
     {
+        meter.HideCharge();
         if (charging == null) return;
         StopCoroutine(charging);
         charging = null;
-        meter.HideCharge();
         int pick = PickBite(Time.time - chargeStart);
         if (pick >= 0) TakeBite(biteSizes[pick]);
     }
@@ -86,6 +93,11 @@ public class PlayerEating : MonoBehaviour, Mouth
         while (true)
         {
             float held = Time.time - chargeStart;
+            if (held >= fullCharge)
+            {
+                Overstuff();
+                yield break;
+            }
             float amount = Mathf.Clamp01(held / fullCharge);
             int pick = PickBite(held);
             if (pick >= 0)
@@ -94,6 +106,12 @@ public class PlayerEating : MonoBehaviour, Mouth
                 meter.ShowCharge(amount, "", tooShortColor);
             yield return null;
         }
+    }
+    void Overstuff()
+    {
+        charging = null;
+        meter.ShowCharge(1f, overstuffLabel, overstuffColor);
+        judge.AddWarning(overstuffReason);
     }
     int PickBite(float held)
     {
@@ -126,13 +144,17 @@ public class PlayerEating : MonoBehaviour, Mouth
     }
     void Swallow()
     {
+        bool early = false;
         if (chewing != null)
         {
             StopCoroutine(chewing);
             if (chewPercent > mostlyChewedPercent)
                 cooldownEnd = Time.time + mostlyChewedCooldown;
             else
+            {
                 cooldownEnd = Time.time + earlySwallowCooldown;
+                early = true;
+            }
         }
         chewing = null;
         sound.StopChewing();
@@ -140,5 +162,6 @@ public class PlayerEating : MonoBehaviour, Mouth
         progress.SetProgress(eatenUnits / totalUnits * 100f);
         mouthUnits = 0f;
         chewPercent = 0f;
+        if (early) judge.AddWarning(earlySwallowReason);
     }
 }

@@ -10,6 +10,7 @@ public class ProgressBar : MonoBehaviour, Progress
     [SerializeField] Color passedColor = new Color(0.30f, 0.69f, 0.31f);
     [SerializeField] Text label;
     public float CurrentProgress => progress;
+    public float PassPercent => passPercent;
     public void SetProgress(float percent)
     {
         progress = Mathf.Clamp(percent, 0f, 100f);

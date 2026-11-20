@@ -7,6 +7,7 @@ public interface Pose
 public interface Progress
 {
     float CurrentProgress { get; }
+    float PassPercent { get; }
     void SetProgress(float percent);
 }
 public interface Food
@@ -16,7 +17,6 @@ public interface Food
 }
 public interface SnackSound
 {
-    void PlayOpen();
     void StartChewing();
     void StopChewing();
 }
@@ -45,4 +45,26 @@ public interface Mouth
     bool HasFood { get; }
     bool IsEating { get; }
     float ChewPercent { get; }
+}
+public interface Clock
+{
+    float TimeLeft { get; }
+    void SetTimeLeft(float seconds);
+}
+public interface Warning
+{
+    int WarningCount { get; }
+    void SetWarnings(int count);
+    void ShowReason(string reason);
+}
+public enum Grade { Caught, Unfinished, Pass, CleanPlate, Ghost }
+public interface Result
+{
+    void ShowResult(Grade grade, float eaten, int warnings, string note);
+    void HideResult();
+}
+public interface Lesson
+{
+    bool IsOver { get; }
+    void AddWarning(string reason);
 }
