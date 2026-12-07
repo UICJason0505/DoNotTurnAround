@@ -9,16 +9,12 @@ public class PlayerEating : MonoBehaviour, Mouth
     {
         [Tooltip("Hold the bite key at least this many seconds")]
         public float minCharge;
-        public float units;
-        public float chewTime;
+        public float units, chewTime;
         public string label;
         public Color color;
     }
     [SerializeField] InputAction biteKey = new InputAction("Bite", InputActionType.Button, "<Keyboard>/space");
-    [SerializeField] GameObject chips;
-    [SerializeField] GameObject progressBar;
-    [SerializeField] GameObject chargeBar;
-    [SerializeField] GameObject lesson;
+    [SerializeField] GameObject chips, progressBar, chargeBar, lesson;
     [SerializeField] float totalUnits = 150f;
     [SerializeField] float fullCharge = 2f;
     [SerializeField] float earlySwallowCooldown = 5f;
@@ -40,14 +36,8 @@ public class PlayerEating : MonoBehaviour, Mouth
     Progress progress;
     Charge meter;
     Lesson judge;
-    float chargeStart;
-    float bagUnits;
-    float eatenUnits;
-    float mouthUnits;
-    float chewPercent;
-    float cooldownEnd;
-    Coroutine charging;
-    Coroutine chewing;
+    float chargeStart, bagUnits, eatenUnits, mouthUnits, chewPercent, cooldownEnd;
+    Coroutine charging, chewing;
     public bool IsCharging => charging != null;
     public bool HasFood => mouthUnits > 0f;
     public bool IsEating => charging != null || chewing != null;

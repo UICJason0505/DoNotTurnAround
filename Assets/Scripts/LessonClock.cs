@@ -12,7 +12,6 @@ public class LessonClock : MonoBehaviour, Clock
         int whole = Mathf.CeilToInt(timeLeft);
         if (whole != shownSeconds) Apply();
     }
-    void OnValidate() => Apply();
     void Apply()
     {
         if (label == null) return;

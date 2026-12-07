@@ -3,12 +3,12 @@ using UnityEngine;
 using UnityEngine.UI;
 public class NoiseWindow : MonoBehaviour, Noise
 {
-    [SerializeField] NoiseState state = NoiseState.Quiet;
     [SerializeField] float warningTime = 0.5f;
     [SerializeField] GameObject caption;
     [SerializeField] Text captionText;
     [SerializeField] string windowCaption = "BRRRRRR! Nobody can hear you.";
     [SerializeField] string warningCaption = "The drill is about to stop...";
+    NoiseState state;
     Coroutine ending;
     public NoiseState CurrentNoise => state;
     public bool IsMasked => state != NoiseState.Quiet;
@@ -34,17 +34,4 @@ public class NoiseWindow : MonoBehaviour, Noise
         ending = null;
         SetNoise(NoiseState.Quiet);
     }
-    void OnValidate()
-    {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.delayCall -= ApplyAfterValidate;
-        UnityEditor.EditorApplication.delayCall += ApplyAfterValidate;
-#endif
-    }
-#if UNITY_EDITOR
-    void ApplyAfterValidate()
-    {
-        if (this != null && !Application.isPlaying) SetNoise(state);
-    }
-#endif
 }

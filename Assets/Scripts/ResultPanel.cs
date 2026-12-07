@@ -4,26 +4,20 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 public class ResultPanel : MonoBehaviour, Result
 {
-    [SerializeField] bool shown;
-    [SerializeField] Grade grade = Grade.Pass;
-    [SerializeField, Range(0f, 100f)] float eaten = 80f;
-    [SerializeField] int warnings;
-    [SerializeField] string note = "";
     [SerializeField] InputAction retryKey = new InputAction("Retry", InputActionType.Button, "<Keyboard>/r");
     [SerializeField] Button retryButton;
-    [SerializeField] Text title;
-    [SerializeField] Text eatenText;
-    [SerializeField] Text warningsText;
-    [SerializeField] Text noteText;
+    [SerializeField] Text title, eatenText, warningsText, noteText;
     [SerializeField] Image[] stars = new Image[3];
-    [SerializeField] Sprite starOn;
-    [SerializeField] Sprite starOff;
+    [SerializeField] Sprite starOn, starOff;
     [SerializeField] Image[] ruleMarks = new Image[3];
-    [SerializeField] Sprite metSprite;
-    [SerializeField] Sprite missedSprite;
+    [SerializeField] Sprite metSprite, missedSprite;
     [SerializeField] string[] titles = { "CAUGHT!", "NOT FINISHED", "PASS", "CLEAN PLATE", "GHOST" };
     [SerializeField] Color failColor = new Color(0.91f, 0.6f, 0.6f);
     [SerializeField] Color passColor = new Color(0.96f, 0.85f, 0.42f);
+    Grade grade;
+    float eaten;
+    int warnings;
+    string note = "";
     void Awake()
     {
         retryKey.performed += context => Retry();
@@ -42,9 +36,8 @@ public class ResultPanel : MonoBehaviour, Result
     public void HideResult() => Show(false);
     void Show(bool visible)
     {
-        shown = visible;
         Apply();
-        gameObject.SetActive(shown);
+        gameObject.SetActive(visible);
     }
     void Retry()
     {
@@ -55,19 +48,6 @@ public class ResultPanel : MonoBehaviour, Result
         SceneManager.LoadScene(scene.buildIndex);
 #endif
     }
-    void OnValidate()
-    {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.delayCall -= ApplyAfterValidate;
-        UnityEditor.EditorApplication.delayCall += ApplyAfterValidate;
-#endif
-    }
-#if UNITY_EDITOR
-    void ApplyAfterValidate()
-    {
-        if (this != null && !Application.isPlaying) Show(shown);
-    }
-#endif
     void Apply()
     {
         int starCount = 0;

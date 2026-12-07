@@ -1,11 +1,10 @@
 using UnityEngine;
-[ExecuteAlways]
 [RequireComponent(typeof(SpriteRenderer))]
 public class TeacherPose : MonoBehaviour, Pose
 {
-    [SerializeField] PoseType pose = PoseType.WritingA;
     [SerializeField] Sprite[] poseSprites = new Sprite[6];
     [SerializeField] GameObject squeakMarker;
+    PoseType pose;
     SpriteRenderer spriteRenderer;
     public PoseType CurrentPose => pose;
     public void SetPose(PoseType newPose)
@@ -15,19 +14,6 @@ public class TeacherPose : MonoBehaviour, Pose
         if (squeakMarker != null) squeakMarker.SetActive(pose == PoseType.Turning);
     }
     void OnEnable() => SetPose(pose);
-    void OnValidate()
-    {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.delayCall -= ApplyAfterValidate;
-        UnityEditor.EditorApplication.delayCall += ApplyAfterValidate;
-#endif
-    }
-#if UNITY_EDITOR
-    void ApplyAfterValidate()
-    {
-        if (this != null) SetPose(pose);
-    }
-#endif
     void ApplySprite()
     {
         if (spriteRenderer == null) spriteRenderer = GetComponent<SpriteRenderer>();

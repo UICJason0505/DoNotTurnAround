@@ -422,7 +422,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d739474ad35f3e4faac90cf9c7a1d73, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LessonJudge
-  lessonTime: 120
   maxWarnings: 3
   cleanPlateWarnings: 1
   progressBar: {fileID: 655024596}
@@ -1736,7 +1735,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 329bd67eb1ac16d418980c49d2282431, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WarningMarks
-  count: 0
   marks:
   - {fileID: 1547154191}
   - {fileID: 1592066455}
@@ -1995,7 +1993,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 694179b3cbd17fb41a73675bee84b82f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProgressBar
-  progress: 0
   passPercent: 75
   cells:
   - {fileID: 1397277711}
@@ -2084,7 +2081,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 1
     m_LineSpacing: 1
-  m_Text: 2:00
+  m_Text: 2:30
 --- !u!222 &681658585
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -3381,7 +3378,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eba536912d2e60944ac1fb2eb16deba3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeacherPoseView
-  pose: 5
   poseSprites:
   - {fileID: 21300000, guid: a3370ef219f13cf41bd386c9e7dc9627, type: 3}
   - {fileID: 21300000, guid: b3b733143d7be7247b38e38b8d3b990a, type: 3}
@@ -3461,7 +3457,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 58c90d9479d2da14198f705c3651da9e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TeacherTurn
-  state: 4
   writeFrameTime: 0.35
 --- !u!114 &1310499532
 MonoBehaviour:
@@ -3612,7 +3607,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1778c0ce4b92fd4c98b42547b8e5a90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chips
-  remaining: 100
   bag: {fileID: 321007417}
   fullSprite: {fileID: 21300000, guid: 0b35afb720602404cbc0f40de3316eb3, type: 3}
   states:
@@ -3639,7 +3633,6 @@ MonoBehaviour:
   caption: {fileID: 733875838}
   captionText: {fileID: 2024410524}
   chewText: Chewing...
-  shownType: 0
 --- !u!1 &1356561690
 GameObject:
   m_ObjectHideFlags: 0
@@ -5917,7 +5910,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1669ab07672b01e4c8d0b8766667d435, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NoiseWindow
-  state: 0
   warningTime: 0.5
   caption: {fileID: 826957506}
   captionText: {fileID: 93807044}
@@ -6218,11 +6210,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 35527d817d6056d4c93fcc586c0b6295, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResultPanel
-  shown: 0
-  grade: 2
-  eaten: 80
-  warnings: 0
-  note: 
   retryKey:
     m_Name: Retry
     m_Type: 1
@@ -7140,7 +7127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de787dc44ec976d459b4b4ce30f11a7c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LessonClock
-  timeLeft: 120
+  timeLeft: 150
   label: {fileID: 681658584}
 --- !u!114 &2050619413
 MonoBehaviour:

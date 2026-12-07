@@ -2,13 +2,13 @@ using UnityEngine;
 using UnityEngine.UI;
 public class ProgressBar : MonoBehaviour, Progress
 {
-    [SerializeField, Range(0f, 100f)] float progress;
     [SerializeField, Range(0f, 100f)] float passPercent = 75f;
     [SerializeField] Image[] cells = new Image[12];
     [SerializeField] Image passMarker;
     [SerializeField] Color belowPassColor = new Color(0.86f, 0.27f, 0.23f);
     [SerializeField] Color passedColor = new Color(0.30f, 0.69f, 0.31f);
     [SerializeField] Text label;
+    float progress;
     public float CurrentProgress => progress;
     public float PassPercent => passPercent;
     public void SetProgress(float percent)
@@ -16,7 +16,6 @@ public class ProgressBar : MonoBehaviour, Progress
         progress = Mathf.Clamp(percent, 0f, 100f);
         Apply();
     }
-    void OnValidate() => Apply();
     void Apply()
     {
         float filledCells = progress / 100f * cells.Length;

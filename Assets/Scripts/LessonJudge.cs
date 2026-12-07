@@ -2,13 +2,9 @@ using System.Collections;
 using UnityEngine;
 public class LessonJudge : MonoBehaviour, Lesson
 {
-    [SerializeField] float lessonTime = 150f;
     [SerializeField] int maxWarnings = 3;
     [SerializeField] int cleanPlateWarnings = 1;
-    [SerializeField] GameObject progressBar;
-    [SerializeField] GameObject clock;
-    [SerializeField] GameObject warningMarks;
-    [SerializeField] GameObject resultPanel;
+    [SerializeField] GameObject progressBar, clock, warningMarks, resultPanel;
     [SerializeField] Behaviour[] stopWhenOver = new Behaviour[0];
     Progress progress;
     Clock timer;
@@ -26,14 +22,14 @@ public class LessonJudge : MonoBehaviour, Lesson
         marks = warningMarks.GetComponent<Warning>();
         result = resultPanel.GetComponent<Result>();
         Time.timeScale = 1f;
-        timer.SetTimeLeft(lessonTime);
+        timer.SetTimeLeft(timer.TimeLeft);
         marks.SetWarnings(0);
         result.HideResult();
     }
     void Start() => countdown = StartCoroutine(Countdown());
     IEnumerator Countdown()
     {
-        float end = Time.time + lessonTime;
+        float end = Time.time + timer.TimeLeft;
         while (Time.time < end && progress.CurrentProgress < 100f)
         {
             timer.SetTimeLeft(end - Time.time);

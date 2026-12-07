@@ -2,8 +2,8 @@ using System.Collections;
 using UnityEngine;
 public class TeacherTurn : MonoBehaviour, Teacher
 {
-    [SerializeField] TeacherState state = TeacherState.Writing;
     [SerializeField] float writeFrameTime = 0.35f;
+    TeacherState state;
     Pose pose;
     Coroutine writing;
     public TeacherState CurrentState => state;
@@ -35,17 +35,4 @@ public class TeacherTurn : MonoBehaviour, Teacher
             yield return new WaitForSeconds(writeFrameTime);
         }
     }
-    void OnValidate()
-    {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.delayCall -= ApplyAfterValidate;
-        UnityEditor.EditorApplication.delayCall += ApplyAfterValidate;
-#endif
-    }
-#if UNITY_EDITOR
-    void ApplyAfterValidate()
-    {
-        if (this != null && !Application.isPlaying) SetState(state);
-    }
-#endif
 }

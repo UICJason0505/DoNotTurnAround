@@ -3,13 +3,13 @@ using UnityEngine;
 using UnityEngine.UI;
 public class WarningMarks : MonoBehaviour, Warning
 {
-    [SerializeField, Range(0, 3)] int count;
     [SerializeField] Image[] marks = new Image[3];
     [SerializeField] Color emptyColor = new Color(1f, 1f, 1f, 0.45f);
     [SerializeField] Color warnedColor = new Color(1f, 0.5f, 0.45f);
     [SerializeField] GameObject banner;
     [SerializeField] Text bannerText;
     [SerializeField] float reasonTime = 2f;
+    int count;
     Coroutine hiding;
     public int WarningCount => count;
     void Awake() => banner.SetActive(false);
@@ -31,7 +31,6 @@ public class WarningMarks : MonoBehaviour, Warning
         hiding = null;
         banner.SetActive(false);
     }
-    void OnValidate() => Apply();
     void Apply()
     {
         for (int i = 0; i < marks.Length; i++)
