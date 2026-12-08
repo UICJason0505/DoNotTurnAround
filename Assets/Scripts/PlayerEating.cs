@@ -80,6 +80,7 @@ public class PlayerEating : MonoBehaviour, Mouth
     }
     IEnumerator Charging()
     {
+        int heard = -1;
         while (true)
         {
             float held = Time.time - chargeStart;
@@ -90,6 +91,11 @@ public class PlayerEating : MonoBehaviour, Mouth
             }
             float amount = Mathf.Clamp01(held / fullCharge);
             int pick = PickBite(held);
+            if (pick > heard)
+            {
+                heard = pick;
+                sound.ChargeStep(pick);
+            }
             if (pick >= 0)
                 meter.ShowCharge(amount, biteSizes[pick].label, biteSizes[pick].color);
             else

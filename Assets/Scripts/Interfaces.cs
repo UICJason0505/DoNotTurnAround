@@ -19,6 +19,7 @@ public interface SnackSound
 {
     void StartChewing();
     void StopChewing();
+    void ChargeStep(int size);
 }
 public enum TeacherState { Writing, FakeTell, Tell, Grace, Facing }
 public interface Teacher

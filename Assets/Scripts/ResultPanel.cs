@@ -5,7 +5,8 @@ using UnityEngine.UI;
 public class ResultPanel : MonoBehaviour, Result
 {
     [SerializeField] InputAction retryKey = new InputAction("Retry", InputActionType.Button, "<Keyboard>/r");
-    [SerializeField] Button retryButton;
+    [SerializeField] InputAction quitKey = new InputAction("Quit", InputActionType.Button, "<Keyboard>/escape");
+    [SerializeField] Button retryButton, quitButton;
     [SerializeField] Text title, eatenText, warningsText, noteText;
     [SerializeField] Image[] stars = new Image[3];
     [SerializeField] Sprite starOn, starOff;
@@ -21,10 +22,20 @@ public class ResultPanel : MonoBehaviour, Result
     void Awake()
     {
         retryKey.performed += context => Retry();
+        quitKey.performed += context => Quit();
         retryButton.onClick.AddListener(Retry);
+        quitButton.onClick.AddListener(Quit);
     }
-    void OnEnable() => retryKey.Enable();
-    void OnDisable() => retryKey.Disable();
+    void OnEnable()
+    {
+        retryKey.Enable();
+        quitKey.Enable();
+    }
+    void OnDisable()
+    {
+        retryKey.Disable();
+        quitKey.Disable();
+    }
     public void ShowResult(Grade newGrade, float newEaten, int newWarnings, string newNote)
     {
         grade = newGrade;
@@ -46,6 +57,14 @@ public class ResultPanel : MonoBehaviour, Result
         UnityEditor.SceneManagement.EditorSceneManager.LoadSceneInPlayMode(scene.path, new LoadSceneParameters(LoadSceneMode.Single));
 #else
         SceneManager.LoadScene(scene.buildIndex);
+#endif
+    }
+    void Quit()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+        Application.Quit();
 #endif
     }
     void Apply()

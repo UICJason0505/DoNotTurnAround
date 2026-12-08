@@ -1099,7 +1099,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ui_sheet_0
+      name: corner_white_0
       rect:
         serializedVersion: 2
         x: 388
@@ -1121,7 +1121,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_1
+      name: corner_white_1
       rect:
         serializedVersion: 2
         x: 404
@@ -1143,7 +1143,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_2
+      name: arrow_white_up
       rect:
         serializedVersion: 2
         x: 419
@@ -1165,7 +1165,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_3
+      name: arrow_white_up_pressed
       rect:
         serializedVersion: 2
         x: 435
@@ -1187,7 +1187,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_4
+      name: tile_cream_raised
       rect:
         serializedVersion: 2
         x: 837
@@ -1209,7 +1209,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_5
+      name: frame_large_tan
       rect:
         serializedVersion: 2
         x: 245
@@ -1231,7 +1231,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_6
+      name: frame_large_tan_nailed
       rect:
         serializedVersion: 2
         x: 293
@@ -1240,7 +1240,7 @@ TextureImporter:
         height: 38
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 7, y: 7, z: 7, w: 7}
       customData: 
       outline: []
       physicsShape: []
@@ -1253,7 +1253,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_7
+      name: tool_tan_blank
       rect:
         serializedVersion: 2
         x: 646
@@ -1275,7 +1275,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_8
+      name: tool_tan_axe
       rect:
         serializedVersion: 2
         x: 678
@@ -1297,7 +1297,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_9
+      name: tool_tan_watering_can
       rect:
         serializedVersion: 2
         x: 710
@@ -1319,7 +1319,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_10
+      name: tool_tan_hatchet
       rect:
         serializedVersion: 2
         x: 742
@@ -1341,7 +1341,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_11
+      name: tool_tan_pickaxe
       rect:
         serializedVersion: 2
         x: 774
@@ -1363,7 +1363,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_12
+      name: tool_tan_scythe
       rect:
         serializedVersion: 2
         x: 806
@@ -1385,7 +1385,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_13
+      name: track_horizontal
       rect:
         serializedVersion: 2
         x: 341
@@ -1407,7 +1407,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_14
+      name: tile_cream_pressed
       rect:
         serializedVersion: 2
         x: 869
@@ -1429,7 +1429,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_15
+      name: tool_white_blank
       rect:
         serializedVersion: 2
         x: 455
@@ -1451,7 +1451,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_16
+      name: tool_white_axe
       rect:
         serializedVersion: 2
         x: 487
@@ -1473,7 +1473,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_17
+      name: tool_white_watering_can
       rect:
         serializedVersion: 2
         x: 519
@@ -1495,7 +1495,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_18
+      name: tool_white_hatchet
       rect:
         serializedVersion: 2
         x: 551
@@ -1517,7 +1517,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_19
+      name: tool_white_pickaxe
       rect:
         serializedVersion: 2
         x: 583
@@ -1539,7 +1539,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_20
+      name: tool_white_scythe
       rect:
         serializedVersion: 2
         x: 615
@@ -1561,7 +1561,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_21
+      name: frame_small_tan
       rect:
         serializedVersion: 2
         x: 153
@@ -1583,7 +1583,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_22
+      name: frame_small_tan_nailed
       rect:
         serializedVersion: 2
         x: 201
@@ -1605,7 +1605,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_23
+      name: square_white_raised
       rect:
         serializedVersion: 2
         x: 11
@@ -1627,7 +1627,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_24
+      name: square_white_flat
       rect:
         serializedVersion: 2
         x: 59
@@ -1649,7 +1649,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_25
+      name: square_white_pressed
       rect:
         serializedVersion: 2
         x: 107
@@ -1671,7 +1671,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_26
+      name: pill_horizontal_light
       rect:
         serializedVersion: 2
         x: 359
@@ -1693,7 +1693,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_27
+      name: corner_white_2
       rect:
         serializedVersion: 2
         x: 388
@@ -1715,7 +1715,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_28
+      name: corner_white_3
       rect:
         serializedVersion: 2
         x: 404
@@ -1737,7 +1737,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_29
+      name: arrow_white_down
       rect:
         serializedVersion: 2
         x: 419
@@ -1759,7 +1759,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_30
+      name: arrow_white_down_pressed
       rect:
         serializedVersion: 2
         x: 435
@@ -1781,7 +1781,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_31
+      name: track_vertical
       rect:
         serializedVersion: 2
         x: 342
@@ -1803,13 +1803,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_32
+      name: round_small_white_raised
       rect:
         serializedVersion: 2
         x: 545
-        y: 208
+        y: 256
         width: 14
-        height: 64
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1825,7 +1825,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_33
+      name: arrow_white_right
       rect:
         serializedVersion: 2
         x: 421
@@ -1847,7 +1847,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_34
+      name: arrow_white_right_pressed
       rect:
         serializedVersion: 2
         x: 437
@@ -1869,7 +1869,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_35
+      name: round_small_white_pressed
       rect:
         serializedVersion: 2
         x: 561
@@ -1891,7 +1891,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_36
+      name: pill_horizontal_medium
       rect:
         serializedVersion: 2
         x: 359
@@ -1913,7 +1913,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_37
+      name: corner_tan_0
       rect:
         serializedVersion: 2
         x: 388
@@ -1935,7 +1935,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_38
+      name: corner_tan_1
       rect:
         serializedVersion: 2
         x: 404
@@ -1957,7 +1957,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_39
+      name: round_white_raised
       rect:
         serializedVersion: 2
         x: 455
@@ -1979,12 +1979,12 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_40
+      name: progress_0
       rect:
         serializedVersion: 2
         x: 592
         y: 260
-        width: 112
+        width: 16
         height: 7
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -2001,7 +2001,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_41
+      name: tile_small_raised
       rect:
         serializedVersion: 2
         x: 711
@@ -2023,7 +2023,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_42
+      name: tile_small_check_raised
       rect:
         serializedVersion: 2
         x: 775
@@ -2045,7 +2045,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_43
+      name: tile_small_cross_raised
       rect:
         serializedVersion: 2
         x: 839
@@ -2067,7 +2067,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_44
+      name: round_white_flat
       rect:
         serializedVersion: 2
         x: 487
@@ -2089,7 +2089,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_45
+      name: progress_fill
       rect:
         serializedVersion: 2
         x: 578
@@ -2111,7 +2111,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_46
+      name: tile_small_pressed
       rect:
         serializedVersion: 2
         x: 742
@@ -2133,7 +2133,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_47
+      name: tile_small_check_pressed
       rect:
         serializedVersion: 2
         x: 806
@@ -2155,7 +2155,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_48
+      name: tile_small_cross_pressed
       rect:
         serializedVersion: 2
         x: 871
@@ -2177,7 +2177,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_49
+      name: round_white_pressed
       rect:
         serializedVersion: 2
         x: 519
@@ -2199,7 +2199,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_50
+      name: arrow_white_left
       rect:
         serializedVersion: 2
         x: 420
@@ -2221,7 +2221,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_51
+      name: arrow_white_left_pressed
       rect:
         serializedVersion: 2
         x: 436
@@ -2243,7 +2243,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_52
+      name: round_small_cream_pressed
       rect:
         serializedVersion: 2
         x: 561
@@ -2265,7 +2265,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_53
+      name: pill_horizontal_dark
       rect:
         serializedVersion: 2
         x: 359
@@ -2287,7 +2287,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_54
+      name: corner_tan_2
       rect:
         serializedVersion: 2
         x: 388
@@ -2309,7 +2309,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_55
+      name: corner_tan_3
       rect:
         serializedVersion: 2
         x: 404
@@ -2331,7 +2331,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_56
+      name: star_tiny_full
       rect:
         serializedVersion: 2
         x: 595
@@ -2353,7 +2353,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_57
+      name: star_tiny_half
       rect:
         serializedVersion: 2
         x: 611
@@ -2375,7 +2375,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_58
+      name: star_tiny_empty
       rect:
         serializedVersion: 2
         x: 627
@@ -2397,7 +2397,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_59
+      name: heart_tiny_full
       rect:
         serializedVersion: 2
         x: 645
@@ -2419,7 +2419,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_60
+      name: heart_tiny_half
       rect:
         serializedVersion: 2
         x: 661
@@ -2441,7 +2441,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_61
+      name: heart_tiny_empty
       rect:
         serializedVersion: 2
         x: 677
@@ -2463,7 +2463,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_62
+      name: coin_tiny
       rect:
         serializedVersion: 2
         x: 693
@@ -2485,7 +2485,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_63
+      name: frame_large_mauve
       rect:
         serializedVersion: 2
         x: 245
@@ -2507,7 +2507,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_64
+      name: frame_large_mauve_nailed
       rect:
         serializedVersion: 2
         x: 293
@@ -2529,7 +2529,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_65
+      name: frame_small_mauve
       rect:
         serializedVersion: 2
         x: 153
@@ -2551,7 +2551,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_66
+      name: frame_small_mauve_nailed
       rect:
         serializedVersion: 2
         x: 201
@@ -2573,7 +2573,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_67
+      name: square_cream_raised
       rect:
         serializedVersion: 2
         x: 11
@@ -2595,7 +2595,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_68
+      name: square_cream_flat
       rect:
         serializedVersion: 2
         x: 59
@@ -2617,7 +2617,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_69
+      name: square_cream_pressed
       rect:
         serializedVersion: 2
         x: 107
@@ -2639,7 +2639,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_70
+      name: arrow_tan_right
       rect:
         serializedVersion: 2
         x: 421
@@ -2661,7 +2661,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_71
+      name: arrow_tan_right_pressed
       rect:
         serializedVersion: 2
         x: 437
@@ -2683,7 +2683,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_72
+      name: round_small_tan_pressed
       rect:
         serializedVersion: 2
         x: 561
@@ -2727,7 +2727,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_74
+      name: star_half
       rect:
         serializedVersion: 2
         x: 610
@@ -2771,7 +2771,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_76
+      name: heart_full
       rect:
         serializedVersion: 2
         x: 644
@@ -2793,7 +2793,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_77
+      name: heart_half
       rect:
         serializedVersion: 2
         x: 660
@@ -2815,7 +2815,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_78
+      name: heart_empty
       rect:
         serializedVersion: 2
         x: 676
@@ -2837,7 +2837,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_79
+      name: coin
       rect:
         serializedVersion: 2
         x: 692
@@ -2859,7 +2859,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_80
+      name: corner_small_white_0
       rect:
         serializedVersion: 2
         x: 389
@@ -2881,7 +2881,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_81
+      name: tile_skull_raised
       rect:
         serializedVersion: 2
         x: 709
@@ -2903,7 +2903,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_82
+      name: tile_podium_raised
       rect:
         serializedVersion: 2
         x: 773
@@ -2925,7 +2925,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_83
+      name: tile_star_raised
       rect:
         serializedVersion: 2
         x: 837
@@ -2947,7 +2947,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_84
+      name: pill_vertical_dark
       rect:
         serializedVersion: 2
         x: 341
@@ -2969,7 +2969,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_85
+      name: pill_vertical_medium
       rect:
         serializedVersion: 2
         x: 357
@@ -2991,7 +2991,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_86
+      name: pill_vertical_light
       rect:
         serializedVersion: 2
         x: 373
@@ -3013,7 +3013,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_87
+      name: corner_small_white_1
       rect:
         serializedVersion: 2
         x: 406
@@ -3035,7 +3035,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_88
+      name: round_cream_raised
       rect:
         serializedVersion: 2
         x: 455
@@ -3057,7 +3057,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_89
+      name: round_cream_flat
       rect:
         serializedVersion: 2
         x: 487
@@ -3079,7 +3079,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_90
+      name: tile_skull_pressed
       rect:
         serializedVersion: 2
         x: 741
@@ -3101,7 +3101,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_91
+      name: tile_podium_pressed
       rect:
         serializedVersion: 2
         x: 805
@@ -3123,7 +3123,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_92
+      name: tile_star_pressed
       rect:
         serializedVersion: 2
         x: 869
@@ -3145,7 +3145,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_93
+      name: round_cream_pressed
       rect:
         serializedVersion: 2
         x: 519
@@ -3167,7 +3167,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_94
+      name: star_big_full
       rect:
         serializedVersion: 2
         x: 593
@@ -3189,7 +3189,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_95
+      name: star_big_half
       rect:
         serializedVersion: 2
         x: 609
@@ -3211,7 +3211,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_96
+      name: star_big_empty
       rect:
         serializedVersion: 2
         x: 625
@@ -3233,7 +3233,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_97
+      name: arrow_tan_left
       rect:
         serializedVersion: 2
         x: 420
@@ -3255,7 +3255,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_98
+      name: arrow_tan_left_pressed
       rect:
         serializedVersion: 2
         x: 436
@@ -3277,7 +3277,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_99
+      name: round_small_brown_pressed
       rect:
         serializedVersion: 2
         x: 561
@@ -3299,7 +3299,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_100
+      name: heart_big_full
       rect:
         serializedVersion: 2
         x: 643
@@ -3321,7 +3321,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_101
+      name: heart_big_half
       rect:
         serializedVersion: 2
         x: 659
@@ -3343,7 +3343,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_102
+      name: heart_big_empty
       rect:
         serializedVersion: 2
         x: 675
@@ -3365,7 +3365,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_103
+      name: coin_big
       rect:
         serializedVersion: 2
         x: 691
@@ -3387,7 +3387,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_104
+      name: corner_small_tan_0
       rect:
         serializedVersion: 2
         x: 389
@@ -3409,7 +3409,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_105
+      name: corner_small_tan_1
       rect:
         serializedVersion: 2
         x: 406
@@ -3431,7 +3431,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_106
+      name: cell_grey_0
       rect:
         serializedVersion: 2
         x: 354
@@ -3453,7 +3453,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_107
+      name: cell_grey_1
       rect:
         serializedVersion: 2
         x: 359
@@ -3475,7 +3475,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_108
+      name: cell_grey_2
       rect:
         serializedVersion: 2
         x: 364
@@ -3497,7 +3497,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_109
+      name: cell_grey_3
       rect:
         serializedVersion: 2
         x: 369
@@ -3519,7 +3519,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_110
+      name: cell_grey_4
       rect:
         serializedVersion: 2
         x: 374
@@ -3541,7 +3541,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_111
+      name: cell_grey_5
       rect:
         serializedVersion: 2
         x: 379
@@ -3563,7 +3563,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_112
+      name: cell_grey_6
       rect:
         serializedVersion: 2
         x: 384
@@ -3585,7 +3585,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_113
+      name: cell_grey_7
       rect:
         serializedVersion: 2
         x: 389
@@ -3607,7 +3607,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_114
+      name: cell_grey_8
       rect:
         serializedVersion: 2
         x: 394
@@ -3629,7 +3629,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_115
+      name: cell_grey_single
       rect:
         serializedVersion: 2
         x: 406
@@ -3651,7 +3651,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_116
+      name: star_shadow_full
       rect:
         serializedVersion: 2
         x: 594
@@ -3673,7 +3673,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_117
+      name: star_shadow_half
       rect:
         serializedVersion: 2
         x: 610
@@ -3695,7 +3695,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_118
+      name: star_shadow_empty
       rect:
         serializedVersion: 2
         x: 626
@@ -3717,7 +3717,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_119
+      name: heart_shadow_full
       rect:
         serializedVersion: 2
         x: 644
@@ -3739,7 +3739,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_120
+      name: heart_shadow_half
       rect:
         serializedVersion: 2
         x: 660
@@ -3761,7 +3761,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_121
+      name: heart_shadow_empty
       rect:
         serializedVersion: 2
         x: 676
@@ -3783,7 +3783,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_122
+      name: coin_shadow
       rect:
         serializedVersion: 2
         x: 692
@@ -3805,7 +3805,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_123
+      name: arrow_tan_up
       rect:
         serializedVersion: 2
         x: 419
@@ -3827,7 +3827,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_124
+      name: arrow_tan_up_pressed
       rect:
         serializedVersion: 2
         x: 435
@@ -3849,7 +3849,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_125
+      name: tile_trophy_raised
       rect:
         serializedVersion: 2
         x: 709
@@ -3871,7 +3871,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_126
+      name: tile_house_raised
       rect:
         serializedVersion: 2
         x: 773
@@ -3893,7 +3893,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_127
+      name: tile_check_raised
       rect:
         serializedVersion: 2
         x: 837
@@ -3937,7 +3937,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_129
+      name: frame_large_plum_nailed
       rect:
         serializedVersion: 2
         x: 293
@@ -3959,7 +3959,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_130
+      name: slider_handle
       rect:
         serializedVersion: 2
         x: 337
@@ -3981,7 +3981,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_131
+      name: round_tan_raised
       rect:
         serializedVersion: 2
         x: 455
@@ -4003,7 +4003,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_132
+      name: round_tan_flat
       rect:
         serializedVersion: 2
         x: 487
@@ -4025,7 +4025,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_133
+      name: tile_trophy_pressed
       rect:
         serializedVersion: 2
         x: 741
@@ -4047,7 +4047,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_134
+      name: tile_house_pressed
       rect:
         serializedVersion: 2
         x: 805
@@ -4069,7 +4069,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_135
+      name: tile_check_pressed
       rect:
         serializedVersion: 2
         x: 869
@@ -4091,7 +4091,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_136
+      name: round_medium_cream
       rect:
         serializedVersion: 2
         x: 557
@@ -4113,7 +4113,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_137
+      name: round_tan_pressed
       rect:
         serializedVersion: 2
         x: 519
@@ -4135,7 +4135,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_138
+      name: frame_small_plum
       rect:
         serializedVersion: 2
         x: 153
@@ -4157,7 +4157,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_139
+      name: frame_small_plum_nailed
       rect:
         serializedVersion: 2
         x: 201
@@ -4179,7 +4179,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_140
+      name: square_tan_raised
       rect:
         serializedVersion: 2
         x: 11
@@ -4201,7 +4201,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_141
+      name: square_tan_flat
       rect:
         serializedVersion: 2
         x: 59
@@ -4223,7 +4223,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_142
+      name: square_tan_pressed
       rect:
         serializedVersion: 2
         x: 107
@@ -4245,7 +4245,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_143
+      name: cell_green_0
       rect:
         serializedVersion: 2
         x: 354
@@ -4267,7 +4267,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_144
+      name: cell_green_1
       rect:
         serializedVersion: 2
         x: 359
@@ -4289,7 +4289,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_145
+      name: cell_green_2
       rect:
         serializedVersion: 2
         x: 364
@@ -4311,7 +4311,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_146
+      name: cell_green_3
       rect:
         serializedVersion: 2
         x: 369
@@ -4333,7 +4333,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_147
+      name: cell_green_4
       rect:
         serializedVersion: 2
         x: 374
@@ -4355,7 +4355,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_148
+      name: cell_green_5
       rect:
         serializedVersion: 2
         x: 379
@@ -4377,7 +4377,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_149
+      name: cell_green_6
       rect:
         serializedVersion: 2
         x: 384
@@ -4399,7 +4399,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_150
+      name: cell_green_7
       rect:
         serializedVersion: 2
         x: 389
@@ -4421,7 +4421,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_151
+      name: cell_green_8
       rect:
         serializedVersion: 2
         x: 394
@@ -4443,7 +4443,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_152
+      name: cell_green_single
       rect:
         serializedVersion: 2
         x: 406
@@ -4465,7 +4465,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_153
+      name: arrow_tan_down
       rect:
         serializedVersion: 2
         x: 419
@@ -4487,7 +4487,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_154
+      name: arrow_tan_down_pressed
       rect:
         serializedVersion: 2
         x: 435
@@ -4509,7 +4509,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_155
+      name: cell_pink_0
       rect:
         serializedVersion: 2
         x: 354
@@ -4531,7 +4531,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_156
+      name: cell_pink_1
       rect:
         serializedVersion: 2
         x: 359
@@ -4553,7 +4553,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_157
+      name: cell_pink_2
       rect:
         serializedVersion: 2
         x: 364
@@ -4575,7 +4575,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_158
+      name: cell_pink_3
       rect:
         serializedVersion: 2
         x: 369
@@ -4597,7 +4597,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_159
+      name: cell_pink_4
       rect:
         serializedVersion: 2
         x: 374
@@ -4619,7 +4619,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_160
+      name: cell_pink_5
       rect:
         serializedVersion: 2
         x: 379
@@ -4641,7 +4641,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_161
+      name: cell_pink_6
       rect:
         serializedVersion: 2
         x: 384
@@ -4663,7 +4663,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_162
+      name: cell_pink_7
       rect:
         serializedVersion: 2
         x: 389
@@ -4685,7 +4685,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_163
+      name: cell_pink_8
       rect:
         serializedVersion: 2
         x: 394
@@ -4707,7 +4707,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_164
+      name: cell_pink_single
       rect:
         serializedVersion: 2
         x: 406
@@ -4729,7 +4729,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_165
+      name: tile_crown_raised
       rect:
         serializedVersion: 2
         x: 709
@@ -4751,7 +4751,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_166
+      name: tile_cart_raised
       rect:
         serializedVersion: 2
         x: 773
@@ -4773,7 +4773,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_167
+      name: tile_cross_raised
       rect:
         serializedVersion: 2
         x: 837
@@ -4795,7 +4795,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_168
+      name: round_brown_raised
       rect:
         serializedVersion: 2
         x: 455
@@ -4817,7 +4817,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_169
+      name: round_brown_flat
       rect:
         serializedVersion: 2
         x: 487
@@ -4839,7 +4839,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_170
+      name: tile_crown_pressed
       rect:
         serializedVersion: 2
         x: 741
@@ -4861,7 +4861,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_171
+      name: tile_cart_pressed
       rect:
         serializedVersion: 2
         x: 805
@@ -4883,7 +4883,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_172
+      name: tile_cross_pressed
       rect:
         serializedVersion: 2
         x: 869
@@ -4905,7 +4905,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_173
+      name: round_medium_tan
       rect:
         serializedVersion: 2
         x: 546
@@ -4927,7 +4927,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_174
+      name: toggle_green_on
       rect:
         serializedVersion: 2
         x: 610
@@ -4949,7 +4949,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_175
+      name: toggle_tan_on
       rect:
         serializedVersion: 2
         x: 674
@@ -4971,7 +4971,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_176
+      name: round_brown_pressed
       rect:
         serializedVersion: 2
         x: 519
@@ -4993,7 +4993,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_177
+      name: toggle_track_green
       rect:
         serializedVersion: 2
         x: 578
@@ -5015,7 +5015,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_178
+      name: toggle_track_tan
       rect:
         serializedVersion: 2
         x: 642
@@ -5037,7 +5037,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_179
+      name: meter_green_0of3_0
       rect:
         serializedVersion: 2
         x: 337
@@ -5059,7 +5059,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_180
+      name: meter_green_0of3_1
       rect:
         serializedVersion: 2
         x: 342
@@ -5081,7 +5081,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_181
+      name: meter_green_0of3_2
       rect:
         serializedVersion: 2
         x: 347
@@ -5103,7 +5103,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_182
+      name: meter_green_1of3_0
       rect:
         serializedVersion: 2
         x: 353
@@ -5125,7 +5125,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_183
+      name: meter_green_1of3_1
       rect:
         serializedVersion: 2
         x: 358
@@ -5147,7 +5147,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_184
+      name: meter_green_1of3_2
       rect:
         serializedVersion: 2
         x: 363
@@ -5169,7 +5169,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_185
+      name: meter_green_2of3_0
       rect:
         serializedVersion: 2
         x: 369
@@ -5191,7 +5191,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_186
+      name: meter_green_2of3_1
       rect:
         serializedVersion: 2
         x: 374
@@ -5213,7 +5213,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_187
+      name: meter_green_2of3_2
       rect:
         serializedVersion: 2
         x: 379
@@ -5235,7 +5235,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_188
+      name: meter_green_3of3_0
       rect:
         serializedVersion: 2
         x: 385
@@ -5257,7 +5257,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_189
+      name: meter_green_3of3_1
       rect:
         serializedVersion: 2
         x: 390
@@ -5279,7 +5279,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_190
+      name: meter_green_3of3_2
       rect:
         serializedVersion: 2
         x: 395
@@ -5301,7 +5301,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_191
+      name: square_brown_raised
       rect:
         serializedVersion: 2
         x: 11
@@ -5323,7 +5323,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_192
+      name: square_brown_flat
       rect:
         serializedVersion: 2
         x: 59
@@ -5345,7 +5345,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_193
+      name: square_brown_pressed
       rect:
         serializedVersion: 2
         x: 107
@@ -5367,7 +5367,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_194
+      name: frame_post_sprout_tan
       rect:
         serializedVersion: 2
         x: 196
@@ -5389,7 +5389,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_195
+      name: frame_post_sprout_plum
       rect:
         serializedVersion: 2
         x: 240
@@ -5411,7 +5411,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_196
+      name: meter_pink_1of3_0
       rect:
         serializedVersion: 2
         x: 353
@@ -5433,7 +5433,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_197
+      name: meter_pink_1of3_1
       rect:
         serializedVersion: 2
         x: 358
@@ -5455,7 +5455,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_198
+      name: meter_pink_1of3_2
       rect:
         serializedVersion: 2
         x: 363
@@ -5477,7 +5477,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_199
+      name: meter_pink_2of3_0
       rect:
         serializedVersion: 2
         x: 369
@@ -5499,7 +5499,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_200
+      name: meter_pink_2of3_1
       rect:
         serializedVersion: 2
         x: 374
@@ -5521,7 +5521,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_201
+      name: meter_pink_2of3_2
       rect:
         serializedVersion: 2
         x: 379
@@ -5543,7 +5543,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_202
+      name: meter_pink_3of3_0
       rect:
         serializedVersion: 2
         x: 385
@@ -5565,7 +5565,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_203
+      name: meter_pink_3of3_1
       rect:
         serializedVersion: 2
         x: 390
@@ -5587,7 +5587,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_204
+      name: meter_pink_3of3_2
       rect:
         serializedVersion: 2
         x: 395
@@ -5653,7 +5653,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_207
+      name: check_dim
       rect:
         serializedVersion: 2
         x: 434
@@ -5675,7 +5675,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_208
+      name: cross_dim
       rect:
         serializedVersion: 2
         x: 467
@@ -5719,7 +5719,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_210
+      name: tile_dollar_raised
       rect:
         serializedVersion: 2
         x: 773
@@ -5741,7 +5741,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_211
+      name: tile_plus_raised
       rect:
         serializedVersion: 2
         x: 837
@@ -5763,7 +5763,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_212
+      name: tile_exclamation_pressed
       rect:
         serializedVersion: 2
         x: 741
@@ -5785,7 +5785,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_213
+      name: tile_dollar_pressed
       rect:
         serializedVersion: 2
         x: 805
@@ -5807,7 +5807,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_214
+      name: tile_plus_pressed
       rect:
         serializedVersion: 2
         x: 869
@@ -5829,7 +5829,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_215
+      name: round_medium_brown
       rect:
         serializedVersion: 2
         x: 546
@@ -5851,7 +5851,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_216
+      name: toggle_grey_off
       rect:
         serializedVersion: 2
         x: 610
@@ -5873,7 +5873,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_217
+      name: toggle_pink_off
       rect:
         serializedVersion: 2
         x: 674
@@ -5895,7 +5895,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_218
+      name: toggle_track_grey
       rect:
         serializedVersion: 2
         x: 578
@@ -5917,7 +5917,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_219
+      name: toggle_track_pink
       rect:
         serializedVersion: 2
         x: 642
@@ -5939,7 +5939,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_220
+      name: cursor_paw_0
       rect:
         serializedVersion: 2
         x: 465
@@ -5961,7 +5961,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_221
+      name: cursor_paw_1
       rect:
         serializedVersion: 2
         x: 481
@@ -6005,7 +6005,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_223
+      name: cursor_arrow_0
       rect:
         serializedVersion: 2
         x: 418
@@ -6027,7 +6027,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_224
+      name: cursor_arrow_1
       rect:
         serializedVersion: 2
         x: 434
@@ -6049,7 +6049,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_225
+      name: cursor_arrow_2
       rect:
         serializedVersion: 2
         x: 450
@@ -6071,7 +6071,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_226
+      name: cursor_paw_2
       rect:
         serializedVersion: 2
         x: 498
@@ -6093,7 +6093,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_227
+      name: signboard
       rect:
         serializedVersion: 2
         x: 568
@@ -6115,7 +6115,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_228
+      name: signboard_hearts
       rect:
         serializedVersion: 2
         x: 616
@@ -6137,7 +6137,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_229
+      name: signboard_hearts_score
       rect:
         serializedVersion: 2
         x: 664
@@ -6159,7 +6159,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_230
+      name: tile_no_raised
       rect:
         serializedVersion: 2
         x: 772
@@ -6181,7 +6181,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_231
+      name: face_green
       rect:
         serializedVersion: 2
         x: 420
@@ -6203,7 +6203,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_232
+      name: face_lime
       rect:
         serializedVersion: 2
         x: 436
@@ -6225,7 +6225,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_233
+      name: face_yellow
       rect:
         serializedVersion: 2
         x: 452
@@ -6247,7 +6247,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_234
+      name: face_orange
       rect:
         serializedVersion: 2
         x: 468
@@ -6269,7 +6269,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_235
+      name: face_red
       rect:
         serializedVersion: 2
         x: 484
@@ -6291,7 +6291,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_236
+      name: face_skull
       rect:
         serializedVersion: 2
         x: 500
@@ -6313,7 +6313,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_237
+      name: tile_question_raised
       rect:
         serializedVersion: 2
         x: 709
@@ -6335,7 +6335,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_238
+      name: tile_minus_raised
       rect:
         serializedVersion: 2
         x: 837
@@ -6357,7 +6357,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_239
+      name: tile_no_pressed
       rect:
         serializedVersion: 2
         x: 804
@@ -6379,7 +6379,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_240
+      name: tile_question_pressed
       rect:
         serializedVersion: 2
         x: 741
@@ -6401,7 +6401,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_241
+      name: tile_minus_pressed
       rect:
         serializedVersion: 2
         x: 869
@@ -6423,7 +6423,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_242
+      name: bubble_left
       rect:
         serializedVersion: 2
         x: 519
@@ -6445,7 +6445,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_243
+      name: square_small_white_0
       rect:
         serializedVersion: 2
         x: 5
@@ -6467,7 +6467,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_244
+      name: square_small_white_1
       rect:
         serializedVersion: 2
         x: 45
@@ -6489,7 +6489,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_245
+      name: square_small_white_2
       rect:
         serializedVersion: 2
         x: 85
@@ -6511,7 +6511,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_246
+      name: square_small_tan_0
       rect:
         serializedVersion: 2
         x: 117
@@ -6533,7 +6533,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_247
+      name: square_small_tan_1
       rect:
         serializedVersion: 2
         x: 157
@@ -6555,7 +6555,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_248
+      name: square_small_tan_2
       rect:
         serializedVersion: 2
         x: 197
@@ -6577,7 +6577,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_249
+      name: edge_white_right
       rect:
         serializedVersion: 2
         x: 29
@@ -6599,7 +6599,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_250
+      name: edge_white_left
       rect:
         serializedVersion: 2
         x: 80
@@ -6621,7 +6621,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_251
+      name: edge_tan_right
       rect:
         serializedVersion: 2
         x: 141
@@ -6643,7 +6643,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_252
+      name: edge_tan_left
       rect:
         serializedVersion: 2
         x: 192
@@ -6665,7 +6665,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_253
+      name: face_framed_green
       rect:
         serializedVersion: 2
         x: 419
@@ -6687,7 +6687,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_254
+      name: face_framed_lime
       rect:
         serializedVersion: 2
         x: 435
@@ -6709,7 +6709,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_255
+      name: face_framed_yellow
       rect:
         serializedVersion: 2
         x: 451
@@ -6731,7 +6731,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_256
+      name: face_framed_orange
       rect:
         serializedVersion: 2
         x: 467
@@ -6753,7 +6753,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_257
+      name: face_framed_red
       rect:
         serializedVersion: 2
         x: 483
@@ -6775,7 +6775,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_258
+      name: face_framed_skull
       rect:
         serializedVersion: 2
         x: 499
@@ -6819,7 +6819,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_260
+      name: tile_chat_raised
       rect:
         serializedVersion: 2
         x: 709
@@ -6841,7 +6841,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_261
+      name: tile_gamepad_raised
       rect:
         serializedVersion: 2
         x: 773
@@ -6863,7 +6863,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_262
+      name: tile_gear_raised
       rect:
         serializedVersion: 2
         x: 837
@@ -6885,7 +6885,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_263
+      name: tile_chat_pressed
       rect:
         serializedVersion: 2
         x: 741
@@ -6907,7 +6907,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_264
+      name: tile_gamepad_pressed
       rect:
         serializedVersion: 2
         x: 805
@@ -6929,7 +6929,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_265
+      name: tile_gear_pressed
       rect:
         serializedVersion: 2
         x: 869
@@ -6951,7 +6951,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_266
+      name: button_play
       rect:
         serializedVersion: 2
         x: 275
@@ -6973,7 +6973,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_267
+      name: dialog_panel
       rect:
         serializedVersion: 2
         x: 371
@@ -6995,7 +6995,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_268
+      name: tag_left_cream
       rect:
         serializedVersion: 2
         x: 551
@@ -7017,7 +7017,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_269
+      name: tag_left_tan
       rect:
         serializedVersion: 2
         x: 583
@@ -7039,7 +7039,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_270
+      name: square_small_cream_0
       rect:
         serializedVersion: 2
         x: 5
@@ -7061,7 +7061,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_271
+      name: square_small_cream_1
       rect:
         serializedVersion: 2
         x: 45
@@ -7083,7 +7083,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_272
+      name: square_small_cream_2
       rect:
         serializedVersion: 2
         x: 85
@@ -7105,7 +7105,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_273
+      name: square_small_brown_0
       rect:
         serializedVersion: 2
         x: 117
@@ -7127,7 +7127,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_274
+      name: square_small_brown_1
       rect:
         serializedVersion: 2
         x: 157
@@ -7149,7 +7149,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_275
+      name: square_small_brown_2
       rect:
         serializedVersion: 2
         x: 197
@@ -7171,7 +7171,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_276
+      name: edge_cream_right
       rect:
         serializedVersion: 2
         x: 29
@@ -7193,7 +7193,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_277
+      name: edge_cream_left
       rect:
         serializedVersion: 2
         x: 80
@@ -7215,7 +7215,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_278
+      name: edge_brown_right
       rect:
         serializedVersion: 2
         x: 141
@@ -7237,7 +7237,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_279
+      name: edge_brown_left
       rect:
         serializedVersion: 2
         x: 192
@@ -7259,13 +7259,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_280
+      name: icon_question_white
       rect:
         serializedVersion: 2
         x: 675
-        y: 38
+        y: 33
         width: 10
-        height: 9
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -7281,13 +7281,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_281
+      name: icon_question_cream
       rect:
         serializedVersion: 2
         x: 771
-        y: 38
+        y: 33
         width: 10
-        height: 9
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -7303,13 +7303,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_282
+      name: icon_question_brown
       rect:
         serializedVersion: 2
         x: 819
-        y: 38
+        y: 33
         width: 10
-        height: 9
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -7325,7 +7325,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_283
+      name: icon_gear_white
       rect:
         serializedVersion: 2
         x: 658
@@ -7347,7 +7347,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_284
+      name: icon_star_white
       rect:
         serializedVersion: 2
         x: 690
@@ -7369,7 +7369,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_285
+      name: icon_gear_cream
       rect:
         serializedVersion: 2
         x: 754
@@ -7391,7 +7391,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_286
+      name: icon_star_cream
       rect:
         serializedVersion: 2
         x: 786
@@ -7413,7 +7413,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_287
+      name: icon_gear_brown
       rect:
         serializedVersion: 2
         x: 802
@@ -7435,7 +7435,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_288
+      name: icon_star_brown
       rect:
         serializedVersion: 2
         x: 834
@@ -7457,7 +7457,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_289
+      name: icon_skull_white
       rect:
         serializedVersion: 2
         x: 642
@@ -7479,7 +7479,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_290
+      name: icon_skull_cream
       rect:
         serializedVersion: 2
         x: 738
@@ -7501,7 +7501,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_291
+      name: icon_skull_brown
       rect:
         serializedVersion: 2
         x: 882
@@ -7523,7 +7523,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_292
+      name: icon_gamepad_white
       rect:
         serializedVersion: 2
         x: 610
@@ -7545,7 +7545,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_293
+      name: icon_chat_white
       rect:
         serializedVersion: 2
         x: 626
@@ -7567,7 +7567,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_294
+      name: icon_gamepad_cream
       rect:
         serializedVersion: 2
         x: 706
@@ -7589,7 +7589,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_295
+      name: icon_chat_cream
       rect:
         serializedVersion: 2
         x: 722
@@ -7611,7 +7611,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_296
+      name: icon_gamepad_brown
       rect:
         serializedVersion: 2
         x: 850
@@ -7633,7 +7633,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_297
+      name: icon_chat_brown
       rect:
         serializedVersion: 2
         x: 866
@@ -7655,79 +7655,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_298
-      rect:
-        serializedVersion: 2
-        x: 678
-        y: 33
-        width: 4
-        height: 4
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 93c763095fa192342adb3b8e1afa64e1
-      internalID: 1752357146805275961
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_299
-      rect:
-        serializedVersion: 2
-        x: 774
-        y: 33
-        width: 4
-        height: 4
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8021f54b8d5e8ec43909f5b0362c5451
-      internalID: -3558271636864092122
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_300
-      rect:
-        serializedVersion: 2
-        x: 822
-        y: 33
-        width: 4
-        height: 4
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: e90a80466bfabc446a1d372bbeccbdde
-      internalID: -926815442843265889
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_301
+      name: icon_exclamation_white
       rect:
         serializedVersion: 2
         x: 614
-        y: 22
+        y: 17
         width: 4
-        height: 9
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -7743,7 +7677,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_302
+      name: icon_dollar_white
       rect:
         serializedVersion: 2
         x: 627
@@ -7765,13 +7699,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_303
+      name: icon_exclamation_cream
       rect:
         serializedVersion: 2
         x: 710
-        y: 22
+        y: 17
         width: 4
-        height: 9
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -7787,7 +7721,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_304
+      name: icon_dollar_cream
       rect:
         serializedVersion: 2
         x: 723
@@ -7809,13 +7743,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_305
+      name: icon_exclamation_brown
       rect:
         serializedVersion: 2
         x: 854
-        y: 22
+        y: 17
         width: 4
-        height: 9
+        height: 14
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -7831,7 +7765,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_306
+      name: icon_dollar_brown
       rect:
         serializedVersion: 2
         x: 867
@@ -7853,7 +7787,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_307
+      name: icon_podium_white
       rect:
         serializedVersion: 2
         x: 657
@@ -7875,7 +7809,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_308
+      name: icon_trophy_white
       rect:
         serializedVersion: 2
         x: 674
@@ -7897,7 +7831,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_309
+      name: icon_podium_cream
       rect:
         serializedVersion: 2
         x: 753
@@ -7919,7 +7853,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_310
+      name: icon_trophy_cream
       rect:
         serializedVersion: 2
         x: 770
@@ -7941,7 +7875,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_311
+      name: icon_podium_brown
       rect:
         serializedVersion: 2
         x: 801
@@ -7963,7 +7897,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_312
+      name: icon_trophy_brown
       rect:
         serializedVersion: 2
         x: 818
@@ -7985,13 +7919,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_313
+      name: icon_crown_white
       rect:
         serializedVersion: 2
         x: 690
-        y: 21
+        y: 18
         width: 12
-        height: 8
+        height: 11
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -8007,13 +7941,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_314
+      name: icon_crown_cream
       rect:
         serializedVersion: 2
         x: 786
-        y: 21
+        y: 18
         width: 12
-        height: 8
+        height: 11
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -8029,13 +7963,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_315
+      name: icon_crown_brown
       rect:
         serializedVersion: 2
         x: 834
-        y: 21
+        y: 18
         width: 12
-        height: 8
+        height: 11
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -8051,7 +7985,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_316
+      name: button_play_pressed
       rect:
         serializedVersion: 2
         x: 275
@@ -8073,7 +8007,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_317
+      name: icon_cart_white
       rect:
         serializedVersion: 2
         x: 643
@@ -8095,7 +8029,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_318
+      name: icon_cart_cream
       rect:
         serializedVersion: 2
         x: 739
@@ -8117,7 +8051,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_319
+      name: icon_cart_brown
       rect:
         serializedVersion: 2
         x: 883
@@ -8139,7 +8073,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_320
+      name: tag_left_cream_small
       rect:
         serializedVersion: 2
         x: 552
@@ -8161,7 +8095,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_321
+      name: tag_left_tan_small
       rect:
         serializedVersion: 2
         x: 584
@@ -8183,139 +8117,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_322
-      rect:
-        serializedVersion: 2
-        x: 614
-        y: 17
-        width: 4
-        height: 4
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2d17e533aec294c4dad45f24b61a588d
-      internalID: 1978904952209497153
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_323
-      rect:
-        serializedVersion: 2
-        x: 710
-        y: 17
-        width: 4
-        height: 4
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 185a2a139bfc82e4a84bddf7625f6b34
-      internalID: -1260480605377118510
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_324
-      rect:
-        serializedVersion: 2
-        x: 854
-        y: 17
-        width: 4
-        height: 4
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: f04d7569c344d4c44b2332fe485b5f45
-      internalID: -2301310594535418843
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_325
-      rect:
-        serializedVersion: 2
-        x: 690
-        y: 18
-        width: 12
-        height: 2
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 1de4fc8b8693c6e4eb7361e4c348d22a
-      internalID: 8651093415990081132
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_326
-      rect:
-        serializedVersion: 2
-        x: 786
-        y: 18
-        width: 12
-        height: 2
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 5e6162aa0d78e604fbef888f94008db9
-      internalID: -536818738996927060
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_327
-      rect:
-        serializedVersion: 2
-        x: 834
-        y: 18
-        width: 12
-        height: 2
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: c4945fb773dd8d44c880ffd68b65a969
-      internalID: -8519012104329186194
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: ui_sheet_328
+      name: icon_plus_white
       rect:
         serializedVersion: 2
         x: 610
@@ -8337,7 +8139,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_329
+      name: icon_cross_white
       rect:
         serializedVersion: 2
         x: 674
@@ -8359,7 +8161,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_330
+      name: icon_no_white
       rect:
         serializedVersion: 2
         x: 690
@@ -8381,7 +8183,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_331
+      name: icon_plus_cream
       rect:
         serializedVersion: 2
         x: 706
@@ -8403,7 +8205,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_332
+      name: icon_cross_cream
       rect:
         serializedVersion: 2
         x: 770
@@ -8425,7 +8227,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_333
+      name: icon_no_cream
       rect:
         serializedVersion: 2
         x: 786
@@ -8447,7 +8249,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_334
+      name: icon_cross_brown
       rect:
         serializedVersion: 2
         x: 818
@@ -8469,7 +8271,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_335
+      name: icon_no_brown
       rect:
         serializedVersion: 2
         x: 834
@@ -8491,7 +8293,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_336
+      name: icon_plus_brown
       rect:
         serializedVersion: 2
         x: 850
@@ -8513,7 +8315,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_337
+      name: icon_house_white
       rect:
         serializedVersion: 2
         x: 642
@@ -8535,7 +8337,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_338
+      name: icon_check_white
       rect:
         serializedVersion: 2
         x: 658
@@ -8557,7 +8359,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_339
+      name: icon_house_cream
       rect:
         serializedVersion: 2
         x: 738
@@ -8579,7 +8381,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_340
+      name: icon_check_cream
       rect:
         serializedVersion: 2
         x: 754
@@ -8601,7 +8403,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_341
+      name: icon_check_brown
       rect:
         serializedVersion: 2
         x: 802
@@ -8623,7 +8425,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_342
+      name: icon_house_brown
       rect:
         serializedVersion: 2
         x: 882
@@ -8645,7 +8447,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_343
+      name: icon_minus_white
       rect:
         serializedVersion: 2
         x: 626
@@ -8667,7 +8469,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_344
+      name: icon_minus_cream
       rect:
         serializedVersion: 2
         x: 722
@@ -8689,7 +8491,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ui_sheet_345
+      name: icon_minus_brown
       rect:
         serializedVersion: 2
         x: 866
@@ -8710,6 +8512,204 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: round_small_cream_raised
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 240
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb7126336c762f64e9f5c78885ae3a57
+      internalID: -190937538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: round_small_tan_raised
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 224
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72a47118fd7b0df42823e3a21d258d21
+      internalID: -1065645553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: round_small_brown_raised
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 208
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc2c4445c15ea247ab99781023276f3
+      internalID: 544915119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: progress_1
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 260
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8429c67d24387c54a87294d83ae8a4d5
+      internalID: -1505308949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: progress_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 260
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e8df2c70c8fb744eacdc5c7d78090d9
+      internalID: 753801381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: progress_3
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 260
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c5f1481d9f8f9488a18b0370a63dcb
+      internalID: 592269355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: progress_4
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 260
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 934f8ad12d158814885c4c7404620688
+      internalID: -2068516185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: progress_5
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 260
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7757e3cd21f9145a113086e31bd8ff
+      internalID: 191891198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: progress_6
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 260
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e925d3ccd3922a34986351bcedfe0adf
+      internalID: 1417187232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -8724,351 +8724,351 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      arrow_tan_down: 2218712293608960261
+      arrow_tan_down_pressed: 8943288460308901744
+      arrow_tan_left: 8514808662704508948
+      arrow_tan_left_pressed: 8783421393548317028
+      arrow_tan_right: -1978320067732530089
+      arrow_tan_right_pressed: -3455659605962349909
+      arrow_tan_up: 1356402203716218755
+      arrow_tan_up_pressed: 8626893122512225398
+      arrow_white_down: -3838826219355763269
+      arrow_white_down_pressed: -6491164259160869232
+      arrow_white_left: -2667445565206099480
+      arrow_white_left_pressed: -5462483773919024353
+      arrow_white_right: -4958887521163967564
+      arrow_white_right_pressed: 6727848102815591920
+      arrow_white_up: 6513800114578786378
+      arrow_white_up_pressed: -2144229491217236358
       board: -1571673252
+      bubble_left: -1111512390014166733
+      button_play: 7597847549754496918
+      button_play_pressed: -1348631296657562458
+      cell_green_0: 7579929910992631888
+      cell_green_1: 8305870211026781347
+      cell_green_2: -8390020381553049656
+      cell_green_3: -4420280821185132075
+      cell_green_4: -4645524043743933118
+      cell_green_5: 4676017725030390992
+      cell_green_6: 4399000324104897693
+      cell_green_7: 8994122645920505958
+      cell_green_8: 1427678358064219823
+      cell_green_single: -2247598947321248105
+      cell_grey_0: -8314452927862734719
+      cell_grey_1: -1836733391139633023
+      cell_grey_2: 2740567807088177913
+      cell_grey_3: 2057503927376667944
+      cell_grey_4: -4235367083500732764
+      cell_grey_5: -4252192025450021628
+      cell_grey_6: -4042396821566254024
+      cell_grey_7: 5651144898070957275
+      cell_grey_8: 7971597081771995372
+      cell_grey_single: 5736422713648547377
+      cell_pink_0: -5296995511222569569
+      cell_pink_1: -2522122381623162643
+      cell_pink_2: 5688357250381728398
+      cell_pink_3: -5959773476255763618
+      cell_pink_4: -5506241434192281315
+      cell_pink_5: 4938243449927635345
+      cell_pink_6: -6454939761054902778
+      cell_pink_7: -7357166378218325848
+      cell_pink_8: -6128208564917343204
+      cell_pink_single: -5983080383577094595
       check: -750171161
+      check_dim: -8668991798484755214
+      coin: 4147989754032356313
+      coin_big: 6902805902648591962
+      coin_shadow: -614093276034426060
+      coin_tiny: 4537472589826114198
+      corner_small_tan_0: -4014611407067439804
+      corner_small_tan_1: -6597456183082645478
+      corner_small_white_0: 7981018651408916495
+      corner_small_white_1: -3946834296597896918
+      corner_tan_0: 1682042885232395224
+      corner_tan_1: 469697989261175740
+      corner_tan_2: 8490581467508516201
+      corner_tan_3: 2952987947025644663
+      corner_white_0: 2303217794823328791
+      corner_white_1: -2638538065173654039
+      corner_white_2: 3336366615233436713
+      corner_white_3: -315423638981485985
       cross: -1810987911
+      cross_dim: -3631493009929004055
+      cursor_arrow_0: 298271977654912205
+      cursor_arrow_1: 360345341677116870
+      cursor_arrow_2: 8344906392553502589
+      cursor_paw_0: -5802372577084771048
+      cursor_paw_1: -3609940099404971135
+      cursor_paw_2: -1131317975072226492
+      dialog_panel: -12222966875508616
+      edge_brown_left: -1554781319049255143
+      edge_brown_right: -7820535982049411871
+      edge_cream_left: 3148682530149900629
+      edge_cream_right: -2956745916203052100
+      edge_tan_left: 5414627019474213896
+      edge_tan_right: 6099364793296702969
+      edge_white_left: 9114220772893236985
+      edge_white_right: -2804531587296092113
+      face_framed_green: 44529138132751639
+      face_framed_lime: 7756851269865490769
+      face_framed_orange: 7920934504166655123
+      face_framed_red: 4193069622034781160
+      face_framed_skull: -2317834640042024329
+      face_framed_yellow: 7518686523776461338
+      face_green: 4212812703526599849
+      face_lime: -3518095370966919412
+      face_orange: 4129503120800944425
+      face_red: -8034073726422094728
+      face_skull: 1744756625047226012
+      face_yellow: -163626764736604748
+      frame_large_mauve: -2697958158263827265
+      frame_large_mauve_nailed: 413470218877975882
+      frame_large_plum_nailed: 3524371391689306730
+      frame_large_tan: -3731040828295532479
+      frame_large_tan_nailed: 8902849420944668550
+      frame_post_sprout_plum: -7247987357609229195
+      frame_post_sprout_tan: 250890385296021146
+      frame_small_mauve: -1901343062675196253
+      frame_small_mauve_nailed: 5627653999701918964
+      frame_small_plum: 352784968015248093
+      frame_small_plum_nailed: -2119498602462123664
+      frame_small_tan: 8666802751176746072
+      frame_small_tan_nailed: -4775948231433683552
+      heart_big_empty: -1302754425350561668
+      heart_big_full: 5975714088738274092
+      heart_big_half: -3803408892306603506
+      heart_empty: 4799930980026346294
+      heart_full: -902739375337282476
+      heart_half: 1428427741311802072
+      heart_shadow_empty: -6581415892168475565
+      heart_shadow_full: 8390460933989796190
+      heart_shadow_half: -1122467954012096496
+      heart_tiny_empty: 5899622868874530815
+      heart_tiny_full: -5611486798146476008
+      heart_tiny_half: 3327522244503683710
+      icon_cart_brown: 770482435760270076
+      icon_cart_cream: -4011453387465688449
+      icon_cart_white: -4320382112975978759
+      icon_chat_brown: -8717472179434875643
+      icon_chat_cream: 5935160857322556720
+      icon_chat_white: -3423337502264037102
+      icon_check_brown: 1505107902
+      icon_check_cream: -29560264
+      icon_check_white: -1752294251
+      icon_cross_brown: 1993519206
+      icon_cross_cream: 1104362734008681633
+      icon_cross_white: 1521369195217432719
+      icon_crown_brown: 3709565777434822344
+      icon_crown_cream: -158461516615380222
+      icon_crown_white: 3911873907722224050
+      icon_dollar_brown: 2789868103937724889
+      icon_dollar_cream: -8509395062020926320
+      icon_dollar_white: -7419349387865394196
+      icon_exclamation_brown: -2625636631206878382
+      icon_exclamation_cream: 2587397552221375560
+      icon_exclamation_white: -8833106422177408877
+      icon_gamepad_brown: -7201307853487557025
+      icon_gamepad_cream: -2775462310163481921
+      icon_gamepad_white: 8694862013532395409
+      icon_gear_brown: -4637573952407234691
+      icon_gear_cream: 7464094396453570552
+      icon_gear_white: 8321344750504753223
+      icon_house_brown: 764712833
+      icon_house_cream: 1781926395
+      icon_house_white: 670855708
+      icon_minus_brown: -1559478629
+      icon_minus_cream: 1137208205
+      icon_minus_white: 1378806311
+      icon_no_brown: -1291494645
+      icon_no_cream: 4436742057334754097
+      icon_no_white: 3852016890137244414
+      icon_plus_brown: -1533901890
+      icon_plus_cream: -703344229052635524
+      icon_plus_white: -5445223468770493327
+      icon_podium_brown: -8092430848931632520
+      icon_podium_cream: 6074155052674643253
+      icon_podium_white: -241768646926194288
+      icon_question_brown: 8860594871020315538
+      icon_question_cream: 5878214110379233224
+      icon_question_white: 1645360360536355398
+      icon_skull_brown: 4684559596773044318
+      icon_skull_cream: -2726016080116494479
+      icon_skull_white: 3242600340169116581
+      icon_star_brown: -28796241876613233
+      icon_star_cream: -8787387667837030645
+      icon_star_white: 3045743181100578176
+      icon_trophy_brown: -538987865312511177
+      icon_trophy_cream: -2232748874263639205
+      icon_trophy_white: -7801098241165490765
+      meter_green_0of3_0: 4273760233596717055
+      meter_green_0of3_1: -2858251670609704524
+      meter_green_0of3_2: -3888084102458661322
+      meter_green_1of3_0: 86703208834655726
+      meter_green_1of3_1: -3684211149246327639
+      meter_green_1of3_2: 3360263510145926152
+      meter_green_2of3_0: -3975595318714706060
+      meter_green_2of3_1: 45362736441216522
+      meter_green_2of3_2: 2864872036491594486
+      meter_green_3of3_0: -4234394811798240631
+      meter_green_3of3_1: -7032026513599866502
+      meter_green_3of3_2: 2612521113843248596
+      meter_pink_1of3_0: 3754449583993144937
+      meter_pink_1of3_1: 1211748226710620174
+      meter_pink_1of3_2: 994502977030045522
+      meter_pink_2of3_0: 2166076748640679103
+      meter_pink_2of3_1: -491318723398737978
+      meter_pink_2of3_2: 3948967366476322785
+      meter_pink_3of3_0: -7051293501802830098
+      meter_pink_3of3_1: 6996273333557376419
+      meter_pink_3of3_2: -8814670177832645185
+      pill_horizontal_dark: -6252949522529559072
+      pill_horizontal_light: -4762431607021960092
+      pill_horizontal_medium: -1050080172828013601
+      pill_vertical_dark: 8151457689259053326
+      pill_vertical_light: -3614357829698164062
+      pill_vertical_medium: 4364430302696407201
       plank: -541697589
       plank_pressed: 947861407
+      progress_0: -7274757209742263227
+      progress_1: -1505308949
+      progress_2: 753801381
+      progress_3: 592269355
+      progress_4: -2068516185
+      progress_5: 191891198
+      progress_6: 1417187232
+      progress_fill: -1157921270405219006
+      round_brown_flat: 2318428680299790425
+      round_brown_pressed: -2846045996152301318
+      round_brown_raised: 2289011329792618258
+      round_cream_flat: 8222990751617507170
+      round_cream_pressed: 2792931391441076762
+      round_cream_raised: 6748024108725350053
+      round_medium_brown: -5451656377539943525
+      round_medium_cream: -433120781424860627
+      round_medium_tan: -6502106565292651447
+      round_small_brown_pressed: 243988433703038812
+      round_small_brown_raised: 544915119
+      round_small_cream_pressed: -3496463472442061675
+      round_small_cream_raised: -190937538
+      round_small_tan_pressed: 1362893364989692227
+      round_small_tan_raised: -1065645553
+      round_small_white_pressed: -8572786711683092034
+      round_small_white_raised: 7229676147346963397
+      round_tan_flat: -8984277387308798434
+      round_tan_pressed: -9172954216315757095
+      round_tan_raised: 5220852753114913662
+      round_white_flat: 7909413325993151951
+      round_white_pressed: 8576097038615508067
+      round_white_raised: -2713449332795233197
+      signboard: -2917928413254586439
+      signboard_hearts: -8985568373393287912
+      signboard_hearts_score: 5849215519588018627
+      slider_handle: 3245880353403940189
+      square_brown_flat: 7682439038674404177
+      square_brown_pressed: -7292738949405876092
+      square_brown_raised: -5232880521738669470
+      square_cream_flat: -2408710759726793583
+      square_cream_pressed: -8996235212212793370
+      square_cream_raised: -2717679246328341092
+      square_small_brown_0: 5048890939943512602
+      square_small_brown_1: 4853391980139061721
+      square_small_brown_2: 5622934878803077289
+      square_small_cream_0: -1381610668627133602
+      square_small_cream_1: -7298657522340816345
+      square_small_cream_2: 900546862854549079
+      square_small_tan_0: 8168786161297631018
+      square_small_tan_1: -1685832386667293781
+      square_small_tan_2: 6146207827197424909
+      square_small_white_0: 3785892047316069335
+      square_small_white_1: -8659492878623794479
+      square_small_white_2: -1720594182229627747
+      square_tan_flat: -6513532885495522381
+      square_tan_pressed: 691667405903662687
+      square_tan_raised: 2313615848851647644
+      square_white_flat: 953856605217829123
+      square_white_pressed: 6450456122473379142
+      square_white_raised: -1320818666569089369
+      star_big_empty: -8772814116241627668
+      star_big_full: -2216060121181792865
+      star_big_half: 3713858482650599368
+      star_half: 7253297993357309405
       star_off: 1903758104
       star_on: 1378307009
-      ui_sheet_0: 2303217794823328791
-      ui_sheet_1: -2638538065173654039
-      ui_sheet_10: 3600677071306826059
-      ui_sheet_100: 5975714088738274092
-      ui_sheet_101: -3803408892306603506
-      ui_sheet_102: -1302754425350561668
-      ui_sheet_103: 6902805902648591962
-      ui_sheet_104: -4014611407067439804
-      ui_sheet_105: -6597456183082645478
-      ui_sheet_106: -8314452927862734719
-      ui_sheet_107: -1836733391139633023
-      ui_sheet_108: 2740567807088177913
-      ui_sheet_109: 2057503927376667944
-      ui_sheet_11: 2484735611950439478
-      ui_sheet_110: -4235367083500732764
-      ui_sheet_111: -4252192025450021628
-      ui_sheet_112: -4042396821566254024
-      ui_sheet_113: 5651144898070957275
-      ui_sheet_114: 7971597081771995372
-      ui_sheet_115: 5736422713648547377
-      ui_sheet_116: -9039815315933449651
-      ui_sheet_117: -831339383133915729
-      ui_sheet_118: 186565129776143652
-      ui_sheet_119: 8390460933989796190
-      ui_sheet_12: 1426012192695510586
-      ui_sheet_120: -1122467954012096496
-      ui_sheet_121: -6581415892168475565
-      ui_sheet_122: -614093276034426060
-      ui_sheet_123: 1356402203716218755
-      ui_sheet_124: 8626893122512225398
-      ui_sheet_125: -593699669346453755
-      ui_sheet_126: -7446488101941444480
-      ui_sheet_127: 2221465484900499448
-      ui_sheet_129: 3524371391689306730
-      ui_sheet_13: 9073404493716639736
-      ui_sheet_130: 3245880353403940189
-      ui_sheet_131: 5220852753114913662
-      ui_sheet_132: -8984277387308798434
-      ui_sheet_133: 504532754726055795
-      ui_sheet_134: -6787742175290563219
-      ui_sheet_135: -7499514893423055692
-      ui_sheet_136: -433120781424860627
-      ui_sheet_137: -9172954216315757095
-      ui_sheet_138: 352784968015248093
-      ui_sheet_139: -2119498602462123664
-      ui_sheet_14: -173577894992013442
-      ui_sheet_140: 2313615848851647644
-      ui_sheet_141: -6513532885495522381
-      ui_sheet_142: 691667405903662687
-      ui_sheet_143: 7579929910992631888
-      ui_sheet_144: 8305870211026781347
-      ui_sheet_145: -8390020381553049656
-      ui_sheet_146: -4420280821185132075
-      ui_sheet_147: -4645524043743933118
-      ui_sheet_148: 4676017725030390992
-      ui_sheet_149: 4399000324104897693
-      ui_sheet_15: 5351421509483395709
-      ui_sheet_150: 8994122645920505958
-      ui_sheet_151: 1427678358064219823
-      ui_sheet_152: -2247598947321248105
-      ui_sheet_153: 2218712293608960261
-      ui_sheet_154: 8943288460308901744
-      ui_sheet_155: -5296995511222569569
-      ui_sheet_156: -2522122381623162643
-      ui_sheet_157: 5688357250381728398
-      ui_sheet_158: -5959773476255763618
-      ui_sheet_159: -5506241434192281315
-      ui_sheet_16: -6139346847928967490
-      ui_sheet_160: 4938243449927635345
-      ui_sheet_161: -6454939761054902778
-      ui_sheet_162: -7357166378218325848
-      ui_sheet_163: -6128208564917343204
-      ui_sheet_164: -5983080383577094595
-      ui_sheet_165: -1574590202002148917
-      ui_sheet_166: 1189716591379879724
-      ui_sheet_167: 7016461881462082766
-      ui_sheet_168: 2289011329792618258
-      ui_sheet_169: 2318428680299790425
-      ui_sheet_17: -1840162631936105029
-      ui_sheet_170: 4611688367933013067
-      ui_sheet_171: -7293083504985960637
-      ui_sheet_172: 5604946463556442319
-      ui_sheet_173: -6502106565292651447
-      ui_sheet_174: -2477684831714712286
-      ui_sheet_175: -2183282965506471141
-      ui_sheet_176: -2846045996152301318
-      ui_sheet_177: -5258137027447503440
-      ui_sheet_178: 1105432530877887265
-      ui_sheet_179: 4273760233596717055
-      ui_sheet_18: 1612924287139909306
-      ui_sheet_180: -2858251670609704524
-      ui_sheet_181: -3888084102458661322
-      ui_sheet_182: 86703208834655726
-      ui_sheet_183: -3684211149246327639
-      ui_sheet_184: 3360263510145926152
-      ui_sheet_185: -3975595318714706060
-      ui_sheet_186: 45362736441216522
-      ui_sheet_187: 2864872036491594486
-      ui_sheet_188: -4234394811798240631
-      ui_sheet_189: -7032026513599866502
-      ui_sheet_19: -5557872705238642351
-      ui_sheet_190: 2612521113843248596
-      ui_sheet_191: -5232880521738669470
-      ui_sheet_192: 7682439038674404177
-      ui_sheet_193: -7292738949405876092
-      ui_sheet_194: 250890385296021146
-      ui_sheet_195: -7247987357609229195
-      ui_sheet_196: 3754449583993144937
-      ui_sheet_197: 1211748226710620174
-      ui_sheet_198: 994502977030045522
-      ui_sheet_199: 2166076748640679103
-      ui_sheet_2: 6513800114578786378
-      ui_sheet_20: -2732779476838374418
-      ui_sheet_200: -491318723398737978
-      ui_sheet_201: 3948967366476322785
-      ui_sheet_202: -7051293501802830098
-      ui_sheet_203: 6996273333557376419
-      ui_sheet_204: -8814670177832645185
-      ui_sheet_207: -8668991798484755214
-      ui_sheet_208: -3631493009929004055
-      ui_sheet_21: 8666802751176746072
-      ui_sheet_210: 4448977129656095504
-      ui_sheet_211: -3778980083677063218
-      ui_sheet_212: 769161587764388690
-      ui_sheet_213: 9182486921665401687
-      ui_sheet_214: 6389934221543712564
-      ui_sheet_215: -5451656377539943525
-      ui_sheet_216: 7148029757603844092
-      ui_sheet_217: -3408821572786651334
-      ui_sheet_218: -2332284740933158623
-      ui_sheet_219: -4891306602632152645
-      ui_sheet_22: -4775948231433683552
-      ui_sheet_220: -5802372577084771048
-      ui_sheet_221: -3609940099404971135
-      ui_sheet_223: 298271977654912205
-      ui_sheet_224: 360345341677116870
-      ui_sheet_225: 8344906392553502589
-      ui_sheet_226: -1131317975072226492
-      ui_sheet_227: -2917928413254586439
-      ui_sheet_228: -8985568373393287912
-      ui_sheet_229: 5849215519588018627
-      ui_sheet_23: -1320818666569089369
-      ui_sheet_230: -6527655450868369980
-      ui_sheet_231: 4212812703526599849
-      ui_sheet_232: -3518095370966919412
-      ui_sheet_233: -163626764736604748
-      ui_sheet_234: 4129503120800944425
-      ui_sheet_235: -8034073726422094728
-      ui_sheet_236: 1744756625047226012
-      ui_sheet_237: 4850205853313668881
-      ui_sheet_238: 4132667754231323653
-      ui_sheet_239: -4743775718810613734
-      ui_sheet_24: 953856605217829123
-      ui_sheet_240: 389035305188938003
-      ui_sheet_241: -4454780296853188839
-      ui_sheet_242: -1111512390014166733
-      ui_sheet_243: 3785892047316069335
-      ui_sheet_244: -8659492878623794479
-      ui_sheet_245: -1720594182229627747
-      ui_sheet_246: 8168786161297631018
-      ui_sheet_247: -1685832386667293781
-      ui_sheet_248: 6146207827197424909
-      ui_sheet_249: -2804531587296092113
-      ui_sheet_25: 6450456122473379142
-      ui_sheet_250: 9114220772893236985
-      ui_sheet_251: 6099364793296702969
-      ui_sheet_252: 5414627019474213896
-      ui_sheet_253: 44529138132751639
-      ui_sheet_254: 7756851269865490769
-      ui_sheet_255: 7518686523776461338
-      ui_sheet_256: 7920934504166655123
-      ui_sheet_257: 4193069622034781160
-      ui_sheet_258: -2317834640042024329
-      ui_sheet_26: -4762431607021960092
-      ui_sheet_260: 1987971802053151362
-      ui_sheet_261: 5575049425723855236
-      ui_sheet_262: -8395343166909173541
-      ui_sheet_263: -5508698283381956202
-      ui_sheet_264: -3974774814184476593
-      ui_sheet_265: -940136165605035828
-      ui_sheet_266: 7597847549754496918
-      ui_sheet_267: -12222966875508616
-      ui_sheet_268: -7871340983262262946
-      ui_sheet_269: 2164980712569097292
-      ui_sheet_27: 3336366615233436713
-      ui_sheet_270: -1381610668627133602
-      ui_sheet_271: -7298657522340816345
-      ui_sheet_272: 900546862854549079
-      ui_sheet_273: 5048890939943512602
-      ui_sheet_274: 4853391980139061721
-      ui_sheet_275: 5622934878803077289
-      ui_sheet_276: -2956745916203052100
-      ui_sheet_277: 3148682530149900629
-      ui_sheet_278: -7820535982049411871
-      ui_sheet_279: -1554781319049255143
-      ui_sheet_28: -315423638981485985
-      ui_sheet_280: 1645360360536355398
-      ui_sheet_281: 5878214110379233224
-      ui_sheet_282: 8860594871020315538
-      ui_sheet_283: 8321344750504753223
-      ui_sheet_284: 3045743181100578176
-      ui_sheet_285: 7464094396453570552
-      ui_sheet_286: -8787387667837030645
-      ui_sheet_287: -4637573952407234691
-      ui_sheet_288: -28796241876613233
-      ui_sheet_289: 3242600340169116581
-      ui_sheet_29: -3838826219355763269
-      ui_sheet_290: -2726016080116494479
-      ui_sheet_291: 4684559596773044318
-      ui_sheet_292: 8694862013532395409
-      ui_sheet_293: -3423337502264037102
-      ui_sheet_294: -2775462310163481921
-      ui_sheet_295: 5935160857322556720
-      ui_sheet_296: -7201307853487557025
-      ui_sheet_297: -8717472179434875643
-      ui_sheet_298: 1752357146805275961
-      ui_sheet_299: -3558271636864092122
-      ui_sheet_3: -2144229491217236358
-      ui_sheet_30: -6491164259160869232
-      ui_sheet_300: -926815442843265889
-      ui_sheet_301: -8833106422177408877
-      ui_sheet_302: -7419349387865394196
-      ui_sheet_303: 2587397552221375560
-      ui_sheet_304: -8509395062020926320
-      ui_sheet_305: -2625636631206878382
-      ui_sheet_306: 2789868103937724889
-      ui_sheet_307: -241768646926194288
-      ui_sheet_308: -7801098241165490765
-      ui_sheet_309: 6074155052674643253
-      ui_sheet_31: -333283173285105809
-      ui_sheet_310: -2232748874263639205
-      ui_sheet_311: -8092430848931632520
-      ui_sheet_312: -538987865312511177
-      ui_sheet_313: 3911873907722224050
-      ui_sheet_314: -158461516615380222
-      ui_sheet_315: 3709565777434822344
-      ui_sheet_316: -1348631296657562458
-      ui_sheet_317: -4320382112975978759
-      ui_sheet_318: -4011453387465688449
-      ui_sheet_319: 770482435760270076
-      ui_sheet_32: 7229676147346963397
-      ui_sheet_320: 3603236242803816208
-      ui_sheet_321: -4960024968150498031
-      ui_sheet_322: 1978904952209497153
-      ui_sheet_323: -1260480605377118510
-      ui_sheet_324: -2301310594535418843
-      ui_sheet_325: 8651093415990081132
-      ui_sheet_326: -536818738996927060
-      ui_sheet_327: -8519012104329186194
-      ui_sheet_328: -5445223468770493327
-      ui_sheet_329: 1521369195217432719
-      ui_sheet_33: -4958887521163967564
-      ui_sheet_330: 3852016890137244414
-      ui_sheet_331: -703344229052635524
-      ui_sheet_332: 1104362734008681633
-      ui_sheet_333: 4436742057334754097
-      ui_sheet_334: 1993519206
-      ui_sheet_335: -1291494645
-      ui_sheet_336: -1533901890
-      ui_sheet_337: 670855708
-      ui_sheet_338: -1752294251
-      ui_sheet_339: 1781926395
-      ui_sheet_34: 6727848102815591920
-      ui_sheet_340: -29560264
-      ui_sheet_341: 1505107902
-      ui_sheet_342: 764712833
-      ui_sheet_343: 1378806311
-      ui_sheet_344: 1137208205
-      ui_sheet_345: -1559478629
-      ui_sheet_35: -8572786711683092034
-      ui_sheet_36: -1050080172828013601
-      ui_sheet_37: 1682042885232395224
-      ui_sheet_38: 469697989261175740
-      ui_sheet_39: -2713449332795233197
-      ui_sheet_4: 1025657084217338065
-      ui_sheet_40: -7274757209742263227
-      ui_sheet_41: 8036203787946220672
-      ui_sheet_42: -6093715963382622992
-      ui_sheet_43: 7394895152751187166
-      ui_sheet_44: 7909413325993151951
-      ui_sheet_45: -1157921270405219006
-      ui_sheet_46: -9023989505210262678
-      ui_sheet_47: 4266487355953482766
-      ui_sheet_48: -3690449303292381167
-      ui_sheet_49: 8576097038615508067
-      ui_sheet_5: -3731040828295532479
-      ui_sheet_50: -2667445565206099480
-      ui_sheet_51: -5462483773919024353
-      ui_sheet_52: -3496463472442061675
-      ui_sheet_53: -6252949522529559072
-      ui_sheet_54: 8490581467508516201
-      ui_sheet_55: 2952987947025644663
-      ui_sheet_56: -1698569736003364800
-      ui_sheet_57: 7855277272967772712
-      ui_sheet_58: 3093177175129861127
-      ui_sheet_59: -5611486798146476008
-      ui_sheet_6: 8902849420944668550
-      ui_sheet_60: 3327522244503683710
-      ui_sheet_61: 5899622868874530815
-      ui_sheet_62: 4537472589826114198
-      ui_sheet_63: -2697958158263827265
-      ui_sheet_64: 413470218877975882
-      ui_sheet_65: -1901343062675196253
-      ui_sheet_66: 5627653999701918964
-      ui_sheet_67: -2717679246328341092
-      ui_sheet_68: -2408710759726793583
-      ui_sheet_69: -8996235212212793370
-      ui_sheet_7: -2154396247123505809
-      ui_sheet_70: -1978320067732530089
-      ui_sheet_71: -3455659605962349909
-      ui_sheet_72: 1362893364989692227
-      ui_sheet_74: 7253297993357309405
-      ui_sheet_76: -902739375337282476
-      ui_sheet_77: 1428427741311802072
-      ui_sheet_78: 4799930980026346294
-      ui_sheet_79: 4147989754032356313
-      ui_sheet_8: -7905699806465219809
-      ui_sheet_80: 7981018651408916495
-      ui_sheet_81: 5120454350098239835
-      ui_sheet_82: -229677179697208791
-      ui_sheet_83: 7459465847717137933
-      ui_sheet_84: 8151457689259053326
-      ui_sheet_85: 4364430302696407201
-      ui_sheet_86: -3614357829698164062
-      ui_sheet_87: -3946834296597896918
-      ui_sheet_88: 6748024108725350053
-      ui_sheet_89: 8222990751617507170
-      ui_sheet_9: 4823624069339726140
-      ui_sheet_90: 4033996926576934274
-      ui_sheet_91: -1602329433817988845
-      ui_sheet_92: -2371914191855489457
-      ui_sheet_93: 2792931391441076762
-      ui_sheet_94: -2216060121181792865
-      ui_sheet_95: 3713858482650599368
-      ui_sheet_96: -8772814116241627668
-      ui_sheet_97: 8514808662704508948
-      ui_sheet_98: 8783421393548317028
-      ui_sheet_99: 243988433703038812
+      star_shadow_empty: 186565129776143652
+      star_shadow_full: -9039815315933449651
+      star_shadow_half: -831339383133915729
+      star_tiny_empty: 3093177175129861127
+      star_tiny_full: -1698569736003364800
+      star_tiny_half: 7855277272967772712
+      tag_left_cream: -7871340983262262946
+      tag_left_cream_small: 3603236242803816208
+      tag_left_tan: 2164980712569097292
+      tag_left_tan_small: -4960024968150498031
+      tile_cart_pressed: -7293083504985960637
+      tile_cart_raised: 1189716591379879724
+      tile_chat_pressed: -5508698283381956202
+      tile_chat_raised: 1987971802053151362
+      tile_check_pressed: -7499514893423055692
+      tile_check_raised: 2221465484900499448
+      tile_cream_pressed: -173577894992013442
+      tile_cream_raised: 1025657084217338065
+      tile_cross_pressed: 5604946463556442319
+      tile_cross_raised: 7016461881462082766
+      tile_crown_pressed: 4611688367933013067
+      tile_crown_raised: -1574590202002148917
+      tile_dollar_pressed: 9182486921665401687
+      tile_dollar_raised: 4448977129656095504
+      tile_exclamation_pressed: 769161587764388690
+      tile_gamepad_pressed: -3974774814184476593
+      tile_gamepad_raised: 5575049425723855236
+      tile_gear_pressed: -940136165605035828
+      tile_gear_raised: -8395343166909173541
+      tile_house_pressed: -6787742175290563219
+      tile_house_raised: -7446488101941444480
+      tile_minus_pressed: -4454780296853188839
+      tile_minus_raised: 4132667754231323653
+      tile_no_pressed: -4743775718810613734
+      tile_no_raised: -6527655450868369980
+      tile_plus_pressed: 6389934221543712564
+      tile_plus_raised: -3778980083677063218
+      tile_podium_pressed: -1602329433817988845
+      tile_podium_raised: -229677179697208791
+      tile_question_pressed: 389035305188938003
+      tile_question_raised: 4850205853313668881
+      tile_skull_pressed: 4033996926576934274
+      tile_skull_raised: 5120454350098239835
+      tile_small_check_pressed: 4266487355953482766
+      tile_small_check_raised: -6093715963382622992
+      tile_small_cross_pressed: -3690449303292381167
+      tile_small_cross_raised: 7394895152751187166
+      tile_small_pressed: -9023989505210262678
+      tile_small_raised: 8036203787946220672
+      tile_star_pressed: -2371914191855489457
+      tile_star_raised: 7459465847717137933
+      tile_trophy_pressed: 504532754726055795
+      tile_trophy_raised: -593699669346453755
+      toggle_green_on: -2477684831714712286
+      toggle_grey_off: 7148029757603844092
+      toggle_pink_off: -3408821572786651334
+      toggle_tan_on: -2183282965506471141
+      toggle_track_green: -5258137027447503440
+      toggle_track_grey: -2332284740933158623
+      toggle_track_pink: -4891306602632152645
+      toggle_track_tan: 1105432530877887265
+      tool_tan_axe: -7905699806465219809
+      tool_tan_blank: -2154396247123505809
+      tool_tan_hatchet: 3600677071306826059
+      tool_tan_pickaxe: 2484735611950439478
+      tool_tan_scythe: 1426012192695510586
+      tool_tan_watering_can: 4823624069339726140
+      tool_white_axe: -6139346847928967490
+      tool_white_blank: 5351421509483395709
+      tool_white_hatchet: 1612924287139909306
+      tool_white_pickaxe: -5557872705238642351
+      tool_white_scythe: -2732779476838374418
+      tool_white_watering_can: -1840162631936105029
+      track_horizontal: 9073404493716639736
+      track_vertical: -333283173285105809
       warning_tile: -1750104555
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
