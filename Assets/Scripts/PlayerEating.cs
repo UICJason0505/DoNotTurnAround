@@ -14,7 +14,7 @@ public class PlayerEating : MonoBehaviour, Mouth
         public Color color;
     }
     [SerializeField] InputAction biteKey = new InputAction("Bite", InputActionType.Button, "<Keyboard>/space");
-    [SerializeField] GameObject chips, progressBar, chargeBar, lesson;
+    [SerializeField] GameObject chips, progressBar, chargeBar, lesson, moveHint;
     [SerializeField] float totalUnits = 150f;
     [SerializeField] float fullCharge = 2f;
     [SerializeField] float earlySwallowCooldown = 5f;
@@ -36,6 +36,7 @@ public class PlayerEating : MonoBehaviour, Mouth
     Progress progress;
     Charge meter;
     Lesson judge;
+    NextMove hint;
     float chargeStart, bagUnits, eatenUnits, mouthUnits, chewPercent, cooldownEnd;
     Coroutine charging, chewing;
     public bool IsCharging => charging != null;
@@ -49,11 +50,13 @@ public class PlayerEating : MonoBehaviour, Mouth
         progress = progressBar.GetComponent<Progress>();
         meter = chargeBar.GetComponent<Charge>();
         judge = lesson.GetComponent<Lesson>();
+        hint = moveHint.GetComponent<NextMove>();
         bagUnits = totalUnits;
         eatenUnits = 0f;
         food.SetRemaining(100f);
         progress.SetProgress(0f);
         meter.HideCharge();
+        hint.SetMove(MoveType.Bite);
         biteKey.performed += OnPress;
         biteKey.canceled += OnRelease;
     }
@@ -125,6 +128,7 @@ public class PlayerEating : MonoBehaviour, Mouth
         bagUnits -= mouthUnits;
         food.SetRemaining(bagUnits / totalUnits * 100f);
         chewPercent = 0f;
+        hint.SetMove(MoveType.Swallow);
         chewing = StartCoroutine(Chew(bite.chewTime));
     }
     IEnumerator Chew(float chewTime)
@@ -158,6 +162,7 @@ public class PlayerEating : MonoBehaviour, Mouth
         progress.SetProgress(eatenUnits / totalUnits * 100f);
         mouthUnits = 0f;
         chewPercent = 0f;
+        hint.SetMove(MoveType.Bite);
         if (early) judge.AddWarning(earlySwallowReason);
     }
 }

@@ -69,3 +69,9 @@ public interface Lesson
     bool IsOver { get; }
     void AddWarning(string reason);
 }
+public enum MoveType { Bite, Swallow }
+public interface NextMove
+{
+    MoveType CurrentMove { get; }
+    void SetMove(MoveType move);
+}
